@@ -1,0 +1,9 @@
+*.fastq.gz
+*.bam
+*.sam
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+*.fai
