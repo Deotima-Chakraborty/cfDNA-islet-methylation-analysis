@@ -1,0 +1,1437 @@
+##fileformat=VCFv4.2
+##FILTER=<ID=PASS,Description="All filters passed">
+##bcftoolsVersion=1.13+htslib-1.13+ds
+##bcftoolsCommand=mpileup -Ou -f reference.fa results/tumor_sorted.bam
+##reference=file://reference.fa
+##contig=<ID=CM000663.2,length=248956422>
+##contig=<ID=KI270706.1,length=175055>
+##contig=<ID=KI270707.1,length=32032>
+##contig=<ID=KI270708.1,length=127682>
+##contig=<ID=KI270709.1,length=66860>
+##contig=<ID=KI270710.1,length=40176>
+##contig=<ID=KI270711.1,length=42210>
+##contig=<ID=KI270712.1,length=176043>
+##contig=<ID=KI270713.1,length=40745>
+##contig=<ID=KI270714.1,length=41717>
+##contig=<ID=CM000664.2,length=242193529>
+##contig=<ID=KI270715.1,length=161471>
+##contig=<ID=KI270716.1,length=153799>
+##contig=<ID=CM000665.2,length=198295559>
+##contig=<ID=GL000221.1,length=155397>
+##contig=<ID=CM000666.2,length=190214555>
+##contig=<ID=GL000008.2,length=209709>
+##contig=<ID=CM000667.2,length=181538259>
+##contig=<ID=GL000208.1,length=92689>
+##contig=<ID=CM000668.2,length=170805979>
+##contig=<ID=CM000669.2,length=159345973>
+##contig=<ID=CM000670.2,length=145138636>
+##contig=<ID=CM000671.2,length=138394717>
+##contig=<ID=KI270717.1,length=40062>
+##contig=<ID=KI270718.1,length=38054>
+##contig=<ID=KI270719.1,length=176845>
+##contig=<ID=KI270720.1,length=39050>
+##contig=<ID=CM000672.2,length=133797422>
+##contig=<ID=CM000673.2,length=135086622>
+##contig=<ID=KI270721.1,length=100316>
+##contig=<ID=CM000674.2,length=133275309>
+##contig=<ID=CM000675.2,length=114364328>
+##contig=<ID=CM000676.2,length=107043718>
+##contig=<ID=GL000009.2,length=201709>
+##contig=<ID=GL000225.1,length=211173>
+##contig=<ID=KI270722.1,length=194050>
+##contig=<ID=GL000194.1,length=191469>
+##contig=<ID=KI270723.1,length=38115>
+##contig=<ID=KI270724.1,length=39555>
+##contig=<ID=KI270725.1,length=172810>
+##contig=<ID=KI270726.1,length=43739>
+##contig=<ID=CM000677.2,length=101991189>
+##contig=<ID=KI270727.1,length=448248>
+##contig=<ID=CM000678.2,length=90338345>
+##contig=<ID=KI270728.1,length=1872759>
+##contig=<ID=CM000679.2,length=83257441>
+##contig=<ID=GL000205.2,length=185591>
+##contig=<ID=KI270729.1,length=280839>
+##contig=<ID=KI270730.1,length=112551>
+##contig=<ID=CM000680.2,length=80373285>
+##contig=<ID=CM000681.2,length=58617616>
+##contig=<ID=CM000682.2,length=64444167>
+##contig=<ID=CM000683.2,length=46709983>
+##contig=<ID=CM000684.2,length=50818468>
+##contig=<ID=KI270731.1,length=150754>
+##contig=<ID=KI270732.1,length=41543>
+##contig=<ID=KI270733.1,length=179772>
+##contig=<ID=KI270734.1,length=165050>
+##contig=<ID=KI270735.1,length=42811>
+##contig=<ID=KI270736.1,length=181920>
+##contig=<ID=KI270737.1,length=103838>
+##contig=<ID=KI270738.1,length=99375>
+##contig=<ID=KI270739.1,length=73985>
+##contig=<ID=CM000685.2,length=156040895>
+##contig=<ID=CM000686.2,length=57227415>
+##contig=<ID=KI270740.1,length=37240>
+##contig=<ID=KI270302.1,length=2274>
+##contig=<ID=KI270304.1,length=2165>
+##contig=<ID=KI270303.1,length=1942>
+##contig=<ID=KI270305.1,length=1472>
+##contig=<ID=KI270322.1,length=21476>
+##contig=<ID=KI270320.1,length=4416>
+##contig=<ID=KI270310.1,length=1201>
+##contig=<ID=KI270316.1,length=1444>
+##contig=<ID=KI270315.1,length=2276>
+##contig=<ID=KI270312.1,length=998>
+##contig=<ID=KI270311.1,length=12399>
+##contig=<ID=KI270317.1,length=37690>
+##contig=<ID=KI270412.1,length=1179>
+##contig=<ID=KI270411.1,length=2646>
+##contig=<ID=KI270414.1,length=2489>
+##contig=<ID=KI270419.1,length=1029>
+##contig=<ID=KI270418.1,length=2145>
+##contig=<ID=KI270420.1,length=2321>
+##contig=<ID=KI270424.1,length=2140>
+##contig=<ID=KI270417.1,length=2043>
+##contig=<ID=KI270422.1,length=1445>
+##contig=<ID=KI270423.1,length=981>
+##contig=<ID=KI270425.1,length=1884>
+##contig=<ID=KI270429.1,length=1361>
+##contig=<ID=KI270442.1,length=392061>
+##contig=<ID=KI270466.1,length=1233>
+##contig=<ID=KI270465.1,length=1774>
+##contig=<ID=KI270467.1,length=3920>
+##contig=<ID=KI270435.1,length=92983>
+##contig=<ID=KI270438.1,length=112505>
+##contig=<ID=KI270468.1,length=4055>
+##contig=<ID=KI270510.1,length=2415>
+##contig=<ID=KI270509.1,length=2318>
+##contig=<ID=KI270518.1,length=2186>
+##contig=<ID=KI270508.1,length=1951>
+##contig=<ID=KI270516.1,length=1300>
+##contig=<ID=KI270512.1,length=22689>
+##contig=<ID=KI270519.1,length=138126>
+##contig=<ID=KI270522.1,length=5674>
+##contig=<ID=KI270511.1,length=8127>
+##contig=<ID=KI270515.1,length=6361>
+##contig=<ID=KI270507.1,length=5353>
+##contig=<ID=KI270517.1,length=3253>
+##contig=<ID=KI270529.1,length=1899>
+##contig=<ID=KI270528.1,length=2983>
+##contig=<ID=KI270530.1,length=2168>
+##contig=<ID=KI270539.1,length=993>
+##contig=<ID=KI270538.1,length=91309>
+##contig=<ID=KI270544.1,length=1202>
+##contig=<ID=KI270548.1,length=1599>
+##contig=<ID=KI270583.1,length=1400>
+##contig=<ID=KI270587.1,length=2969>
+##contig=<ID=KI270580.1,length=1553>
+##contig=<ID=KI270581.1,length=7046>
+##contig=<ID=KI270579.1,length=31033>
+##contig=<ID=KI270589.1,length=44474>
+##contig=<ID=KI270590.1,length=4685>
+##contig=<ID=KI270584.1,length=4513>
+##contig=<ID=KI270582.1,length=6504>
+##contig=<ID=KI270588.1,length=6158>
+##contig=<ID=KI270593.1,length=3041>
+##contig=<ID=KI270591.1,length=5796>
+##contig=<ID=KI270330.1,length=1652>
+##contig=<ID=KI270329.1,length=1040>
+##contig=<ID=KI270334.1,length=1368>
+##contig=<ID=KI270333.1,length=2699>
+##contig=<ID=KI270335.1,length=1048>
+##contig=<ID=KI270338.1,length=1428>
+##contig=<ID=KI270340.1,length=1428>
+##contig=<ID=KI270336.1,length=1026>
+##contig=<ID=KI270337.1,length=1121>
+##contig=<ID=KI270363.1,length=1803>
+##contig=<ID=KI270364.1,length=2855>
+##contig=<ID=KI270362.1,length=3530>
+##contig=<ID=KI270366.1,length=8320>
+##contig=<ID=KI270378.1,length=1048>
+##contig=<ID=KI270379.1,length=1045>
+##contig=<ID=KI270389.1,length=1298>
+##contig=<ID=KI270390.1,length=2387>
+##contig=<ID=KI270387.1,length=1537>
+##contig=<ID=KI270395.1,length=1143>
+##contig=<ID=KI270396.1,length=1880>
+##contig=<ID=KI270388.1,length=1216>
+##contig=<ID=KI270394.1,length=970>
+##contig=<ID=KI270386.1,length=1788>
+##contig=<ID=KI270391.1,length=1484>
+##contig=<ID=KI270383.1,length=1750>
+##contig=<ID=KI270393.1,length=1308>
+##contig=<ID=KI270384.1,length=1658>
+##contig=<ID=KI270392.1,length=971>
+##contig=<ID=KI270381.1,length=1930>
+##contig=<ID=KI270385.1,length=990>
+##contig=<ID=KI270382.1,length=4215>
+##contig=<ID=KI270376.1,length=1136>
+##contig=<ID=KI270374.1,length=2656>
+##contig=<ID=KI270372.1,length=1650>
+##contig=<ID=KI270373.1,length=1451>
+##contig=<ID=KI270375.1,length=2378>
+##contig=<ID=KI270371.1,length=2805>
+##contig=<ID=KI270448.1,length=7992>
+##contig=<ID=KI270521.1,length=7642>
+##contig=<ID=GL000195.1,length=182896>
+##contig=<ID=GL000219.1,length=179198>
+##contig=<ID=GL000220.1,length=161802>
+##contig=<ID=GL000224.1,length=179693>
+##contig=<ID=KI270741.1,length=157432>
+##contig=<ID=GL000226.1,length=15008>
+##contig=<ID=GL000213.1,length=164239>
+##contig=<ID=KI270743.1,length=210658>
+##contig=<ID=KI270744.1,length=168472>
+##contig=<ID=KI270745.1,length=41891>
+##contig=<ID=KI270746.1,length=66486>
+##contig=<ID=KI270747.1,length=198735>
+##contig=<ID=KI270748.1,length=93321>
+##contig=<ID=KI270749.1,length=158759>
+##contig=<ID=KI270750.1,length=148850>
+##contig=<ID=KI270751.1,length=150742>
+##contig=<ID=KI270752.1,length=27745>
+##contig=<ID=KI270753.1,length=62944>
+##contig=<ID=KI270754.1,length=40191>
+##contig=<ID=KI270755.1,length=36723>
+##contig=<ID=KI270756.1,length=79590>
+##contig=<ID=KI270757.1,length=71251>
+##contig=<ID=GL000214.1,length=137718>
+##contig=<ID=KI270742.1,length=186739>
+##contig=<ID=GL000216.2,length=176608>
+##contig=<ID=GL000218.1,length=161147>
+##contig=<ID=KQ031383.1,length=467143>
+##contig=<ID=KQ983255.1,length=278659>
+##contig=<ID=KN538361.1,length=305542>
+##contig=<ID=KQ458383.1,length=349938>
+##contig=<ID=KN196473.1,length=166200>
+##contig=<ID=KZ208904.1,length=166136>
+##contig=<ID=KZ559100.1,length=44955>
+##contig=<ID=KN196472.1,length=186494>
+##contig=<ID=KZ208905.1,length=140355>
+##contig=<ID=KQ458382.1,length=141019>
+##contig=<ID=KV880763.1,length=551020>
+##contig=<ID=KN196474.1,length=122022>
+##contig=<ID=KN538360.1,length=460100>
+##contig=<ID=KZ208906.1,length=330031>
+##contig=<ID=KQ458384.1,length=212205>
+##contig=<ID=ML143342.1,length=84043>
+##contig=<ID=KQ031384.1,length=481245>
+##contig=<ID=KZ208907.1,length=181658>
+##contig=<ID=KQ983256.1,length=535088>
+##contig=<ID=KZ208908.1,length=140361>
+##contig=<ID=KN538363.1,length=365499>
+##contig=<ID=ML143341.1,length=145975>
+##contig=<ID=KN538362.1,length=208149>
+##contig=<ID=KV766192.1,length=411654>
+##contig=<ID=KN196475.1,length=451168>
+##contig=<ID=KQ031385.1,length=373699>
+##contig=<ID=KN538364.1,length=415308>
+##contig=<ID=ML143343.1,length=215443>
+##contig=<ID=KZ208909.1,length=175849>
+##contig=<ID=KQ031386.1,length=165718>
+##contig=<ID=KN196476.1,length=305979>
+##contig=<ID=KZ559104.1,length=105527>
+##contig=<ID=KZ559105.1,length=195063>
+##contig=<ID=KZ559103.1,length=302885>
+##contig=<ID=KZ559102.1,length=197752>
+##contig=<ID=KZ559101.1,length=164041>
+##contig=<ID=ML143344.1,length=235734>
+##contig=<ID=ML143347.1,length=176674>
+##contig=<ID=KQ090013.1,length=90922>
+##contig=<ID=ML143346.1,length=53476>
+##contig=<ID=ML143348.1,length=125549>
+##contig=<ID=ML143345.1,length=341066>
+##contig=<ID=ML143349.1,length=276109>
+##contig=<ID=KQ090014.1,length=163749>
+##contig=<ID=KQ090015.1,length=236512>
+##contig=<ID=KV766193.1,length=420675>
+##contig=<ID=KQ983257.1,length=230434>
+##contig=<ID=KQ983258.1,length=205407>
+##contig=<ID=KZ208910.1,length=135987>
+##contig=<ID=KN196477.1,length=139087>
+##contig=<ID=KV575243.1,length=362221>
+##contig=<ID=ML143350.1,length=89956>
+##contig=<ID=KV575244.1,length=673059>
+##contig=<ID=KZ208911.1,length=242796>
+##contig=<ID=KQ090017.1,length=82315>
+##contig=<ID=KQ031387.1,length=320750>
+##contig=<ID=KN196478.1,length=268330>
+##contig=<ID=KQ090016.1,length=245716>
+##contig=<ID=KV766194.1,length=139427>
+##contig=<ID=ML143351.1,length=73265>
+##contig=<ID=ML143352.1,length=254759>
+##contig=<ID=KZ559106.1,length=172555>
+##contig=<ID=KV880764.1,length=142129>
+##contig=<ID=KV880765.1,length=468267>
+##contig=<ID=KZ208912.1,length=589656>
+##contig=<ID=KZ208913.1,length=680662>
+##contig=<ID=KQ031388.1,length=179932>
+##contig=<ID=KZ208915.1,length=6367528>
+##contig=<ID=KV880767.1,length=265876>
+##contig=<ID=KV880766.1,length=156998>
+##contig=<ID=KZ559107.1,length=103072>
+##contig=<ID=KZ208914.1,length=165120>
+##contig=<ID=KQ090018.1,length=163882>
+##contig=<ID=KQ090019.1,length=134099>
+##contig=<ID=KN196479.1,length=330164>
+##contig=<ID=ML143353.1,length=25408>
+##contig=<ID=ML143354.1,length=454963>
+##contig=<ID=KN538367.1,length=420164>
+##contig=<ID=ML143355.1,length=292944>
+##contig=<ID=KQ090020.1,length=185507>
+##contig=<ID=KN196480.1,length=277797>
+##contig=<ID=KQ090021.1,length=264545>
+##contig=<ID=KN538366.1,length=85284>
+##contig=<ID=KN538365.1,length=14347>
+##contig=<ID=KQ759759.1,length=196940>
+##contig=<ID=ML143358.1,length=270122>
+##contig=<ID=KN538368.1,length=203552>
+##contig=<ID=ML143360.1,length=170928>
+##contig=<ID=KZ559109.1,length=279644>
+##contig=<ID=KZ559108.1,length=305244>
+##contig=<ID=KV766195.1,length=140877>
+##contig=<ID=KZ559111.1,length=181167>
+##contig=<ID=ML143359.1,length=217075>
+##contig=<ID=ML143357.1,length=165419>
+##contig=<ID=KZ559110.1,length=301637>
+##contig=<ID=KQ090022.1,length=181958>
+##contig=<ID=ML143356.1,length=45257>
+##contig=<ID=KN196481.1,length=108875>
+##contig=<ID=KQ090023.1,length=109323>
+##contig=<ID=KZ208916.1,length=1046838>
+##contig=<ID=ML143362.1,length=192531>
+##contig=<ID=KN538369.1,length=541038>
+##contig=<ID=KN196482.1,length=211377>
+##contig=<ID=KZ208918.1,length=174808>
+##contig=<ID=KQ759760.1,length=315610>
+##contig=<ID=KZ208917.1,length=64689>
+##contig=<ID=KN538370.1,length=86533>
+##contig=<ID=KZ559112.1,length=154139>
+##contig=<ID=ML143361.1,length=297568>
+##contig=<ID=ML143366.1,length=409912>
+##contig=<ID=KN538372.1,length=356766>
+##contig=<ID=KQ090024.1,length=168146>
+##contig=<ID=ML143363.1,length=7309>
+##contig=<ID=KN196483.1,length=35455>
+##contig=<ID=KN538373.1,length=148762>
+##contig=<ID=KQ090025.1,length=123480>
+##contig=<ID=ML143364.1,length=158944>
+##contig=<ID=ML143365.1,length=65394>
+##contig=<ID=KN538371.1,length=206320>
+##contig=<ID=ML143367.1,length=399183>
+##contig=<ID=KZ208920.1,length=690932>
+##contig=<ID=ML143368.1,length=264228>
+##contig=<ID=KZ208919.1,length=171798>
+##contig=<ID=KN538374.1,length=4998962>
+##contig=<ID=ML143372.1,length=396515>
+##contig=<ID=ML143371.1,length=5500449>
+##contig=<ID=KQ031389.1,length=2365364>
+##contig=<ID=ML143370.1,length=369264>
+##contig=<ID=ML143369.1,length=97763>
+##contig=<ID=KQ090026.1,length=59016>
+##contig=<ID=KZ559113.1,length=480415>
+##contig=<ID=KV880768.1,length=1927115>
+##contig=<ID=ML143373.1,length=270967>
+##contig=<ID=KQ090027.1,length=267463>
+##contig=<ID=KZ208921.1,length=78609>
+##contig=<ID=KQ031390.1,length=169136>
+##contig=<ID=KV766196.1,length=281919>
+##contig=<ID=ML143374.1,length=137908>
+##contig=<ID=KV575245.1,length=154723>
+##contig=<ID=KV766198.1,length=276292>
+##contig=<ID=KV766197.1,length=246895>
+##contig=<ID=KZ559114.1,length=116753>
+##contig=<ID=ML143375.1,length=56695>
+##contig=<ID=KZ559116.1,length=163186>
+##contig=<ID=KQ458385.1,length=205101>
+##contig=<ID=KZ559115.1,length=230843>
+##contig=<ID=KQ090028.1,length=407387>
+##contig=<ID=KZ208922.1,length=93070>
+##contig=<ID=ML143376.1,length=493165>
+##contig=<ID=KQ458386.1,length=405389>
+##contig=<ID=KN196484.1,length=370917>
+##contig=<ID=KV575246.1,length=163926>
+##contig=<ID=KV575247.1,length=170206>
+##contig=<ID=KV575248.1,length=168131>
+##contig=<ID=KV575249.1,length=293522>
+##contig=<ID=KV575250.1,length=241058>
+##contig=<ID=KV575251.1,length=159285>
+##contig=<ID=KV575252.1,length=178197>
+##contig=<ID=KV575253.1,length=166713>
+##contig=<ID=KV575254.1,length=99845>
+##contig=<ID=KV575255.1,length=161095>
+##contig=<ID=KV575256.1,length=223118>
+##contig=<ID=KV575257.1,length=100553>
+##contig=<ID=KV575259.1,length=171263>
+##contig=<ID=KV575260.1,length=145691>
+##contig=<ID=KV575258.1,length=156965>
+##contig=<ID=ML143377.1,length=519485>
+##contig=<ID=ML143380.1,length=412368>
+##contig=<ID=ML143378.1,length=461303>
+##contig=<ID=KN196485.1,length=156562>
+##contig=<ID=KQ458387.1,length=155930>
+##contig=<ID=KQ458388.1,length=174749>
+##contig=<ID=KN196486.1,length=153027>
+##contig=<ID=KQ759761.1,length=145162>
+##contig=<ID=ML143379.1,length=12295>
+##contig=<ID=KQ759762.1,length=101037>
+##contig=<ID=KV766199.1,length=188004>
+##contig=<ID=ML143385.1,length=17435>
+##contig=<ID=ML143382.1,length=28824>
+##contig=<ID=ML143383.1,length=68192>
+##contig=<ID=ML143381.1,length=403128>
+##contig=<ID=ML143384.1,length=14678>
+##contig=<ID=KZ208923.1,length=48370>
+##contig=<ID=KZ208924.1,length=209722>
+##contig=<ID=KN196487.1,length=101150>
+##contig=<ID=KI270762.1,length=354444>
+##contig=<ID=KI270766.1,length=256271>
+##contig=<ID=KI270760.1,length=109528>
+##contig=<ID=KI270765.1,length=185285>
+##contig=<ID=GL383518.1,length=182439>
+##contig=<ID=GL383519.1,length=110268>
+##contig=<ID=GL383520.2,length=366580>
+##contig=<ID=KI270764.1,length=50258>
+##contig=<ID=KI270763.1,length=911658>
+##contig=<ID=KI270759.1,length=425601>
+##contig=<ID=KI270761.1,length=165834>
+##contig=<ID=KI270770.1,length=136240>
+##contig=<ID=KI270773.1,length=70887>
+##contig=<ID=KI270774.1,length=223625>
+##contig=<ID=KI270769.1,length=120616>
+##contig=<ID=GL383521.1,length=143390>
+##contig=<ID=KI270772.1,length=133041>
+##contig=<ID=KI270775.1,length=138019>
+##contig=<ID=KI270771.1,length=110395>
+##contig=<ID=KI270768.1,length=110099>
+##contig=<ID=GL582966.2,length=96131>
+##contig=<ID=GL383522.1,length=123821>
+##contig=<ID=KI270776.1,length=174166>
+##contig=<ID=KI270767.1,length=161578>
+##contig=<ID=JH636055.2,length=173151>
+##contig=<ID=KI270783.1,length=109187>
+##contig=<ID=KI270780.1,length=224108>
+##contig=<ID=GL383526.1,length=180671>
+##contig=<ID=KI270777.1,length=173649>
+##contig=<ID=KI270778.1,length=248252>
+##contig=<ID=KI270781.1,length=113034>
+##contig=<ID=KI270779.1,length=205312>
+##contig=<ID=KI270782.1,length=162429>
+##contig=<ID=KI270784.1,length=184404>
+##contig=<ID=KI270790.1,length=220246>
+##contig=<ID=GL383528.1,length=376187>
+##contig=<ID=KI270787.1,length=111943>
+##contig=<ID=GL000257.2,length=586476>
+##contig=<ID=KI270788.1,length=158965>
+##contig=<ID=GL383527.1,length=164536>
+##contig=<ID=KI270785.1,length=119912>
+##contig=<ID=KI270789.1,length=205944>
+##contig=<ID=KI270786.1,length=244096>
+##contig=<ID=KI270793.1,length=126136>
+##contig=<ID=KI270792.1,length=179043>
+##contig=<ID=KI270791.1,length=195710>
+##contig=<ID=GL383532.1,length=82728>
+##contig=<ID=GL949742.1,length=226852>
+##contig=<ID=KI270794.1,length=164558>
+##contig=<ID=GL339449.2,length=1612928>
+##contig=<ID=GL383530.1,length=101241>
+##contig=<ID=KI270796.1,length=172708>
+##contig=<ID=GL383531.1,length=173459>
+##contig=<ID=KI270795.1,length=131892>
+##contig=<ID=GL000250.2,length=4672374>
+##contig=<ID=KI270800.1,length=175808>
+##contig=<ID=KI270799.1,length=152148>
+##contig=<ID=GL383533.1,length=124736>
+##contig=<ID=KI270801.1,length=870480>
+##contig=<ID=KI270802.1,length=75005>
+##contig=<ID=KB021644.2,length=185823>
+##contig=<ID=KI270797.1,length=197536>
+##contig=<ID=KI270798.1,length=271782>
+##contig=<ID=KI270804.1,length=157952>
+##contig=<ID=KI270809.1,length=209586>
+##contig=<ID=KI270806.1,length=158166>
+##contig=<ID=GL383534.2,length=119183>
+##contig=<ID=KI270803.1,length=1111570>
+##contig=<ID=KI270808.1,length=271455>
+##contig=<ID=KI270807.1,length=126434>
+##contig=<ID=KI270805.1,length=209988>
+##contig=<ID=KI270818.1,length=145606>
+##contig=<ID=KI270812.1,length=282736>
+##contig=<ID=KI270811.1,length=292436>
+##contig=<ID=KI270821.1,length=985506>
+##contig=<ID=KI270813.1,length=300230>
+##contig=<ID=KI270822.1,length=624492>
+##contig=<ID=KI270814.1,length=141812>
+##contig=<ID=KI270810.1,length=374415>
+##contig=<ID=KI270819.1,length=133535>
+##contig=<ID=KI270820.1,length=36640>
+##contig=<ID=KI270817.1,length=158983>
+##contig=<ID=KI270816.1,length=305841>
+##contig=<ID=KI270815.1,length=132244>
+##contig=<ID=GL383539.1,length=162988>
+##contig=<ID=GL383540.1,length=71551>
+##contig=<ID=GL383541.1,length=171286>
+##contig=<ID=GL383542.1,length=60032>
+##contig=<ID=KI270823.1,length=439082>
+##contig=<ID=GL383545.1,length=179254>
+##contig=<ID=KI270824.1,length=181496>
+##contig=<ID=GL383546.1,length=309802>
+##contig=<ID=KI270825.1,length=188315>
+##contig=<ID=KI270832.1,length=210133>
+##contig=<ID=KI270830.1,length=177092>
+##contig=<ID=KI270831.1,length=296895>
+##contig=<ID=KI270829.1,length=204059>
+##contig=<ID=GL383547.1,length=154407>
+##contig=<ID=JH159136.1,length=200998>
+##contig=<ID=JH159137.1,length=191409>
+##contig=<ID=KI270827.1,length=67707>
+##contig=<ID=KI270826.1,length=186169>
+##contig=<ID=GL877875.1,length=167313>
+##contig=<ID=GL877876.1,length=408271>
+##contig=<ID=KI270837.1,length=40090>
+##contig=<ID=GL383549.1,length=120804>
+##contig=<ID=KI270835.1,length=238139>
+##contig=<ID=GL383550.2,length=169178>
+##contig=<ID=GL383552.1,length=138655>
+##contig=<ID=GL383553.2,length=152874>
+##contig=<ID=KI270834.1,length=119498>
+##contig=<ID=GL383551.1,length=184319>
+##contig=<ID=KI270833.1,length=76061>
+##contig=<ID=KI270836.1,length=56134>
+##contig=<ID=KI270840.1,length=191684>
+##contig=<ID=KI270839.1,length=180306>
+##contig=<ID=KI270843.1,length=103832>
+##contig=<ID=KI270841.1,length=169134>
+##contig=<ID=KI270838.1,length=306913>
+##contig=<ID=KI270842.1,length=37287>
+##contig=<ID=KI270844.1,length=322166>
+##contig=<ID=KI270847.1,length=1511111>
+##contig=<ID=KI270845.1,length=180703>
+##contig=<ID=KI270846.1,length=1351393>
+##contig=<ID=KI270852.1,length=478999>
+##contig=<ID=KI270851.1,length=263054>
+##contig=<ID=KI270848.1,length=327382>
+##contig=<ID=GL383554.1,length=296527>
+##contig=<ID=KI270849.1,length=244917>
+##contig=<ID=GL383555.2,length=388773>
+##contig=<ID=KI270850.1,length=430880>
+##contig=<ID=KI270854.1,length=134193>
+##contig=<ID=KI270856.1,length=63982>
+##contig=<ID=KI270855.1,length=232857>
+##contig=<ID=KI270853.1,length=2659700>
+##contig=<ID=GL383556.1,length=192462>
+##contig=<ID=GL383557.1,length=89672>
+##contig=<ID=GL383563.3,length=375691>
+##contig=<ID=KI270862.1,length=391357>
+##contig=<ID=KI270861.1,length=196688>
+##contig=<ID=KI270857.1,length=2877074>
+##contig=<ID=JH159146.1,length=278131>
+##contig=<ID=JH159147.1,length=70345>
+##contig=<ID=GL383564.2,length=133151>
+##contig=<ID=GL000258.2,length=1821992>
+##contig=<ID=GL383565.1,length=223995>
+##contig=<ID=KI270858.1,length=235827>
+##contig=<ID=KI270859.1,length=108763>
+##contig=<ID=GL383566.1,length=90219>
+##contig=<ID=KI270860.1,length=178921>
+##contig=<ID=KI270864.1,length=111737>
+##contig=<ID=GL383567.1,length=289831>
+##contig=<ID=GL383570.1,length=164789>
+##contig=<ID=GL383571.1,length=198278>
+##contig=<ID=GL383568.1,length=104552>
+##contig=<ID=GL383569.1,length=167950>
+##contig=<ID=GL383572.1,length=159547>
+##contig=<ID=KI270863.1,length=167999>
+##contig=<ID=KI270868.1,length=61734>
+##contig=<ID=KI270865.1,length=52969>
+##contig=<ID=GL383573.1,length=385657>
+##contig=<ID=GL383575.2,length=170222>
+##contig=<ID=GL383576.1,length=188024>
+##contig=<ID=GL383574.1,length=155864>
+##contig=<ID=KI270866.1,length=43156>
+##contig=<ID=KI270867.1,length=233762>
+##contig=<ID=GL949746.1,length=987716>
+##contig=<ID=GL383577.2,length=128386>
+##contig=<ID=KI270869.1,length=118774>
+##contig=<ID=KI270871.1,length=58661>
+##contig=<ID=KI270870.1,length=183433>
+##contig=<ID=GL383578.2,length=63917>
+##contig=<ID=KI270874.1,length=166743>
+##contig=<ID=KI270873.1,length=143900>
+##contig=<ID=GL383579.2,length=201197>
+##contig=<ID=GL383580.2,length=74653>
+##contig=<ID=GL383581.2,length=116689>
+##contig=<ID=KI270872.1,length=82692>
+##contig=<ID=KI270875.1,length=259914>
+##contig=<ID=KI270878.1,length=186262>
+##contig=<ID=KI270879.1,length=304135>
+##contig=<ID=KI270876.1,length=263666>
+##contig=<ID=KI270877.1,length=101331>
+##contig=<ID=GL383583.2,length=96924>
+##contig=<ID=GL383582.2,length=162811>
+##contig=<ID=KI270880.1,length=284869>
+##contig=<ID=KI270881.1,length=144206>
+##contig=<ID=KI270892.1,length=162212>
+##contig=<ID=KI270894.1,length=214158>
+##contig=<ID=KI270893.1,length=161218>
+##contig=<ID=KI270895.1,length=162896>
+##contig=<ID=KI270896.1,length=378547>
+##contig=<ID=KI270897.1,length=1144418>
+##contig=<ID=KI270898.1,length=130957>
+##contig=<ID=GL000251.2,length=4795265>
+##contig=<ID=KI270899.1,length=190869>
+##contig=<ID=KI270901.1,length=136959>
+##contig=<ID=KI270900.1,length=318687>
+##contig=<ID=KI270902.1,length=106711>
+##contig=<ID=KI270903.1,length=214625>
+##contig=<ID=KI270904.1,length=572349>
+##contig=<ID=KI270906.1,length=196384>
+##contig=<ID=KI270905.1,length=5161414>
+##contig=<ID=KI270907.1,length=137721>
+##contig=<ID=KI270910.1,length=157099>
+##contig=<ID=KI270909.1,length=325800>
+##contig=<ID=JH159148.1,length=88070>
+##contig=<ID=KI270908.1,length=1423190>
+##contig=<ID=KI270912.1,length=174061>
+##contig=<ID=KI270911.1,length=157710>
+##contig=<ID=GL949747.2,length=729520>
+##contig=<ID=KB663609.1,length=74013>
+##contig=<ID=KI270913.1,length=274009>
+##contig=<ID=KI270924.1,length=166540>
+##contig=<ID=KI270925.1,length=555799>
+##contig=<ID=GL000252.2,length=4604811>
+##contig=<ID=KI270926.1,length=229282>
+##contig=<ID=KI270927.1,length=218612>
+##contig=<ID=GL949748.2,length=1064304>
+##contig=<ID=KI270928.1,length=176103>
+##contig=<ID=KI270934.1,length=163458>
+##contig=<ID=GL000253.2,length=4677643>
+##contig=<ID=GL949749.2,length=1091841>
+##contig=<ID=KI270935.1,length=197351>
+##contig=<ID=GL000254.2,length=4827813>
+##contig=<ID=GL949750.2,length=1066390>
+##contig=<ID=KI270936.1,length=164170>
+##contig=<ID=GL000255.2,length=4606388>
+##contig=<ID=GL949751.2,length=1002683>
+##contig=<ID=KI270937.1,length=165607>
+##contig=<ID=GL000256.2,length=4929269>
+##contig=<ID=GL949752.1,length=987100>
+##contig=<ID=KI270758.1,length=76752>
+##contig=<ID=GL949753.2,length=796479>
+##contig=<ID=KI270938.1,length=1066800>
+##contig=<ID=KI270882.1,length=248807>
+##contig=<ID=KI270883.1,length=170399>
+##contig=<ID=KI270884.1,length=157053>
+##contig=<ID=KI270885.1,length=171027>
+##contig=<ID=KI270886.1,length=204239>
+##contig=<ID=KI270887.1,length=209512>
+##contig=<ID=KI270888.1,length=155532>
+##contig=<ID=KI270889.1,length=170698>
+##contig=<ID=KI270890.1,length=184499>
+##contig=<ID=KI270891.1,length=170680>
+##contig=<ID=KI270914.1,length=205194>
+##contig=<ID=KI270915.1,length=170665>
+##contig=<ID=KI270916.1,length=184516>
+##contig=<ID=KI270917.1,length=190932>
+##contig=<ID=KI270918.1,length=123111>
+##contig=<ID=KI270919.1,length=170701>
+##contig=<ID=KI270920.1,length=198005>
+##contig=<ID=KI270921.1,length=282224>
+##contig=<ID=KI270922.1,length=187935>
+##contig=<ID=KI270923.1,length=189352>
+##contig=<ID=KI270929.1,length=186203>
+##contig=<ID=KI270930.1,length=200773>
+##contig=<ID=KI270931.1,length=170148>
+##contig=<ID=KI270932.1,length=215732>
+##contig=<ID=KI270933.1,length=170537>
+##contig=<ID=GL000209.2,length=177381>
+##contig=<ID=J01415.2,length=16569>
+##ALT=<ID=*,Description="Represents allele(s) other than observed.">
+##INFO=<ID=INDEL,Number=0,Type=Flag,Description="Indicates that the variant is an INDEL.">
+##INFO=<ID=IDV,Number=1,Type=Integer,Description="Maximum number of raw reads supporting an indel">
+##INFO=<ID=IMF,Number=1,Type=Float,Description="Maximum fraction of raw reads supporting an indel">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Raw read depth">
+##INFO=<ID=VDB,Number=1,Type=Float,Description="Variant Distance Bias for filtering splice-site artefacts in RNA-seq data (bigger is better)",Version="3">
+##INFO=<ID=RPBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Read Position Bias (closer to 0 is better)">
+##INFO=<ID=MQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality Bias (closer to 0 is better)">
+##INFO=<ID=BQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Base Quality Bias (closer to 0 is better)">
+##INFO=<ID=MQSBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality vs Strand Bias (closer to 0 is better)">
+##INFO=<ID=SCBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Soft-Clip Length Bias (closer to 0 is better)">
+##INFO=<ID=FS,Number=1,Type=Float,Description="Phred-scaled p-value using Fisher's exact test to detect strand bias">
+##INFO=<ID=SGB,Number=1,Type=Float,Description="Segregation based metric.">
+##INFO=<ID=MQ0F,Number=1,Type=Float,Description="Fraction of MQ0 reads (smaller is better)">
+##FORMAT=<ID=PL,Number=G,Type=Integer,Description="List of Phred-scaled genotype likelihoods">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##INFO=<ID=AC,Number=A,Type=Integer,Description="Allele count in genotypes for each ALT allele, in the same order as listed">
+##INFO=<ID=AN,Number=1,Type=Integer,Description="Total number of alleles in called genotypes">
+##INFO=<ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-forward , ref-reverse, alt-forward and alt-reverse bases">
+##INFO=<ID=MQ,Number=1,Type=Integer,Description="Average mapping quality">
+##bcftools_callVersion=1.13+htslib-1.13+ds
+##bcftools_callCommand=call -mv -Ov -o results/tumor_variants.vcf; Date=Wed May 20 21:31:50 2026
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	results/tumor_sorted.bam
+CM000663.2	3126770	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000663.2	3126893	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000663.2	4697696	.	C	T	20.8568	.	DP=4;SGB=-0.379885;RPBZ=1;BQBZ=1;SCBZ=-1;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,0,1,0;MQ=60	GT:PL	0/1:54,0,14
+CM000663.2	6150541	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000663.2	6350743	.	A	C	225.417	.	DP=38;VDB=1.29641e-11;SGB=-0.69168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,14;MQ=60	GT:PL	1/1:255,57,0
+CM000663.2	10689408	.	T	C	90.4151	.	DP=4;VDB=0.06;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000663.2	12191478	.	A	AG	24.4299	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.06;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:54,6,0
+CM000663.2	26773623	.	G	C,T	104.826	.	DP=14;VDB=4.12831e-08;SGB=-0.680642;RPBZ=-1.26491;BQBZ=-2.54951;SCBZ=0.658281;FS=0;MQ0F=0;AC=1,1;AN=2;DP4=1,0,8,4;MQ=60	GT:PL	1/2:165,36,67,97,0,138
+CM000663.2	37310395	.	T	A	192.404	.	DP=20;VDB=0.00231828;SGB=-0.590765;RPBZ=-0.654654;BQBZ=-1;SCBZ=0.113389;FS=0;MQ0F=0;AC=1;AN=2;DP4=4,1,3,2;MQ=60	GT:PL	0/1:225,0,219
+CM000663.2	37310519	.	A	C	145.416	.	DP=10;VDB=6.99472e-07;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,10;MQ=60	GT:PL	1/1:175,30,0
+CM000663.2	37310521	.	A	C	145.416	.	DP=10;VDB=6.99472e-07;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,10;MQ=60	GT:PL	1/1:175,30,0
+CM000663.2	37310529	.	A	C	145.416	.	DP=10;VDB=6.99472e-07;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,10;MQ=60	GT:PL	1/1:175,30,0
+CM000663.2	37438598	.	T	A	140.416	.	DP=9;VDB=5.52906e-06;SGB=-0.662043;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,9,0;MQ=60	GT:PL	1/1:170,27,0
+CM000663.2	37438600	.	C	G	138.416	.	DP=9;VDB=6.61497e-06;SGB=-0.662043;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,9,0;MQ=60	GT:PL	1/1:168,27,0
+CM000663.2	37438707	.	G	A	225.417	.	DP=17;VDB=8.25997e-06;SGB=-0.662043;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,6;MQ=60	GT:PL	1/1:255,27,0
+CM000663.2	43590791	.	T	C	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000663.2	48687259	.	CAA	CA	96.4152	.	INDEL;IDV=20;IMF=1;DP=20;VDB=2.63505e-13;SGB=-0.692067;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,20,0;MQ=60	GT:PL	1/1:126,60,0
+CM000663.2	48687354	.	G	A	75.4803	.	DP=40;VDB=0.0249187;SGB=-0.511536;RPBZ=-0.133193;SCBZ=-0.133193;FS=0;MQ0F=0;AC=1;AN=2;DP4=12,5,2,1;MQ=60	GT:PL	0/1:111,0,255
+CM000663.2	48687391	.	C	T	225.417	.	DP=40;VDB=2.63505e-13;SGB=-0.692067;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,14,6;MQ=60	GT:PL	1/1:255,60,0
+CM000663.2	76868607	.	G	C	15.1167	.	DP=6;VDB=0.00677046;SGB=-0.590765;RPBZ=0;MQBZ=0.933257;BQBZ=0.707107;FS=0;MQ0F=0.166667;AC=2;AN=2;DP4=1,0,5,0;MQ=16	GT:PL	1/1:42,6,0
+CM000663.2	112287024	.	A	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000663.2	114713830	.	C	T	228.357	.	DP=250;VDB=0;SGB=-0.693147;RPBZ=-7.84219;BQBZ=0.16898;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,4,3,243;MQ=60	GT:PL	1/1:255,255,0
+CM000663.2	114713981	.	G	A	41.3137	.	DP=4;VDB=0.0249187;SGB=-0.511536;RPBZ=-0.57735;BQBZ=1.34164;SCBZ=-1.73205;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,0,3,0;MQ=60	GT:PL	1/1:68,1,0
+CM000663.2	157164026	.	C	G	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:92,9,0
+CM000663.2	157164036	.	T	C	18.4764	.	DP=6;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:48,3,0
+CM000663.2	157164081	.	TGGG	TGGGGGG	197.416	.	INDEL;IDV=5;IMF=0.833333;DP=6;VDB=0.0404803;SGB=-0.590765;RPBZ=0.316228;SCBZ=1;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,2;MQ=60	GT:PL	1/1:227,15,0
+CM000663.2	228351599	.	G	A	124.416	.	DP=7;VDB=0.000149395;SGB=-0.636426;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,7,0;MQ=60	GT:PL	1/1:154,21,0
+CM000663.2	228351631	.	A	G	225.417	.	DP=12;VDB=0.00663729;SGB=-0.636426;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,2;MQ=60	GT:PL	1/1:255,21,0
+CM000663.2	230121325	.	G	T	121.415	.	DP=6;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:151,9,0
+CM000663.2	230121333	.	A	C	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000663.2	233515819	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000663.2	236604526	.	T	C	225.417	.	DP=44;VDB=1.83649e-10;SGB=-0.692562;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,13,9;MQ=60	GT:PL	1/1:255,66,0
+CM000664.2	9225754	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	10266033	.	A	G	44.4146	.	DP=3;VDB=0.0249187;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:74,9,0
+CM000664.2	10266042	.	C	G	143.416	.	DP=6;VDB=0.0395055;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,3;MQ=60	GT:PL	1/1:173,12,0
+CM000664.2	22296339	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000664.2	25981526	.	A	C	225.417	.	DP=28;VDB=5.87498e-11;SGB=-0.691153;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,7,11;MQ=60	GT:PL	1/1:255,54,0
+CM000664.2	28847745	.	caaaaaaaaaaaa	cAaaaaaaaaaaaa	12.6563	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:42,6,0
+CM000664.2	32357172	.	G	C	168.416	.	DP=32;VDB=4.67041e-20;SGB=-0.69312;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,32,0;MQ=60	GT:PL	1/1:198,96,0
+CM000664.2	44345025	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	48248220	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	48248226	.	T	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	52067392	.	C	T	21.4353	.	DP=4;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,0,1,0;MQ=60	GT:PL	0/1:54,0,54
+CM000664.2	52067530	.	A	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000664.2	52067532	.	A	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000664.2	52067540	.	A	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000664.2	70530704	.	T	A	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000664.2	111665163	.	C	T	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000664.2	112072588	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	115590830	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000664.2	118859508	.	A	T	145.237	.	DP=17;VDB=4.49525e-10;SGB=-0.688148;BQBZ=2.36209;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,2,0,15;MQ=60	GT:PL	1/1:172,26,0
+CM000664.2	118859510	.	C	G	201.416	.	DP=18;VDB=2.40425e-11;SGB=-0.691153;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,17;MQ=60	GT:PL	1/1:231,54,0
+CM000664.2	118859653	.	T	G	174.416	.	DP=57;VDB=1.12104e-44;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,57;MQ=60	GT:PL	1/1:204,172,0
+CM000664.2	130301886	.	A	G	105.415	.	DP=4;VDB=0.0138351;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,2;MQ=60	GT:PL	1/1:135,12,0
+CM000664.2	130301890	.	G	A	29.409	.	DP=4;VDB=0.1;SGB=-0.453602;RPBZ=0;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,1,1;MQ=60	GT:PL	0/1:62,0,62
+CM000664.2	136244394	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	138011422	.	G	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	152294213	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	154586528	.	A	G	6.59633	.	DP=6;SGB=-0.379885;RPBZ=-0.707107;BQBZ=-1.41421;SCBZ=-0.707107;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,0,1;MQ=60	GT:PL	0/1:39,0,111
+CM000664.2	159191046	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000664.2	173468734	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	173468759	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	177234145	.	T	C	44.8394	.	DP=250;VDB=3.75937e-20;SGB=-0.693127;BQBZ=-0.608383;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,5,0,33;MQ=60	GT:PL	1/1:72,44,0
+CM000664.2	178136126	.	T	C	21.4455	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=51	GT:PL	1/1:51,3,0
+CM000664.2	182491110	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	182491140	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	218180652	.	A	G	14.3183	.	DP=8;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,0,1,0;MQ=60	GT:PL	0/1:48,0,140
+CM000664.2	218180680	.	A	G	14.3183	.	DP=8;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,0,1,0;MQ=60	GT:PL	0/1:48,0,140
+CM000664.2	218180708	.	G	C	154.416	.	DP=8;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=60	GT:PL	1/1:184,12,0
+CM000664.2	223119767	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000664.2	239189960	.	A	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000664.2	241945439	.	CTT	CT	168.416	.	INDEL;IDV=112;IMF=1;DP=112;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,112;MQ=46	GT:PL	1/1:198,255,0
+CM000665.2	9808396	.	T	C	21.4353	.	DP=4;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,0,0,1;MQ=60	GT:PL	0/1:54,0,54
+CM000665.2	14561656	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000665.2	15936387	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	15936388	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	30691401	.	G	A	121.378	.	DP=25;VDB=2.26006e-08;SGB=-0.686358;BQBZ=0.174617;SCBZ=-4.89898;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,11,14,0;MQ=60	GT:PL	0/1:154,0,143
+CM000665.2	38459927	.	T	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000665.2	39147329	.	A	C	221.417	.	DP=10;VDB=0.00187095;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,3;MQ=60	GT:PL	1/1:251,15,0
+CM000665.2	39147352	.	A	G	10.9605	.	DP=10;SGB=-0.379885;BQBZ=0.5;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,2,0,1;MQ=60	GT:PL	0/1:45,0,195
+CM000665.2	42698898	.	CGG	CGGG	208.417	.	INDEL;IDV=14;IMF=1;DP=14;VDB=2.26006e-08;SGB=-0.686358;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,7,7;MQ=60	GT:PL	1/1:238,42,0
+CM000665.2	45762202	.	T	C	7.30814	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:36,3,0
+CM000665.2	50630984	.	C	G	225.417	.	DP=189;VDB=1.16448e-42;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,54,42;MQ=60	GT:PL	1/1:255,255,0
+CM000665.2	57981694	.	T	G	157.416	.	DP=19;VDB=1.29641e-11;SGB=-0.69168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,19;MQ=60	GT:PL	1/1:187,57,0
+CM000665.2	63523393	.	A	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	63523406	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	63523419	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	78868567	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	94495650	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	98901153	.	G	C	225.417	.	DP=22;VDB=2.26006e-08;SGB=-0.676189;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,6;MQ=60	GT:PL	1/1:255,33,0
+CM000665.2	121907621	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	121907643	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	126505171	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	126568175	.	G	A	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000665.2	136215057	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	136215100	.	A	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000665.2	140742078	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	144568320	.	caaaaaaaaaaaaaaaaaaaa	caaaaaaaaaaaaaaaaaa,caaaaaaaaaaaaaaa	195.893	.	INDEL;IDV=108;IMF=0.646707;DP=167;VDB=4.70434e-09;SGB=-0.693147;RPBZ=-1.1651;MQBZ=4.94622;MQSBZ=3.98221;SCBZ=-3.9033;FS=0;MQ0F=0;AC=1,1;AN=2;DP4=17,23,44,39;MQ=58	GT:PL	1/2:255,33,121,180,0,224
+CM000665.2	144568453	.	A	C	185.416	.	DP=93;VDB=1.4013e-44;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,93;MQ=60	GT:PL	1/1:215,255,0
+CM000665.2	144800087	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000665.2	144800093	.	G	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000665.2	172511232	.	G	A	161.416	.	DP=8;VDB=9.50611e-05;SGB=-0.636426;MQSBZ=1.58114;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,5;MQ=59	GT:PL	1/1:191,21,0
+CM000665.2	172511236	.	T	C	86.0024	.	DP=8;VDB=0.000411984;SGB=-0.616816;RPBZ=2.44949;BQBZ=1.39443;SCBZ=1.57181;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,0,0,6;MQ=60	GT:PL	1/1:116,0,4
+CM000665.2	179203686	.	A	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000665.2	179218250	.	A	T	228.413	.	DP=250;VDB=0;SGB=-0.693147;BQBZ=4.2045;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,4,1,245;MQ=60	GT:PL	1/1:255,255,0
+CM000665.2	179218401	.	T	A	76.4149	.	DP=7;VDB=0.000713702;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:106,18,0
+CM000665.2	197334074	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+GL000221.1	15230	.	T	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=43	GT:PL	1/1:30,3,0
+CM000666.2	826870	.	A	T	53.4192	.	DP=4;VDB=0.00671048;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=60	GT:PL	1/1:83,9,0
+CM000666.2	826876	.	T	C	182.416	.	DP=8;VDB=0.00671048;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,3;MQ=60	GT:PL	1/1:212,12,0
+CM000666.2	826920	.	T	C	14.9721	.	DP=8;SGB=-0.379885;BQBZ=0.942809;SCBZ=0.57735;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,2,0,1;MQ=60	GT:PL	0/1:48,0,108
+CM000666.2	1803245	.	T	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000666.2	1803247	.	T	A	32.4168	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:62,6,0
+CM000666.2	1803254	.	C	T	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000666.2	1988337	.	CA	C	162.416	.	INDEL;IDV=27;IMF=0.519231;DP=52;VDB=1.30483e-15;SGB=-0.693021;RPBZ=-7.14143;SCBZ=-7.07107;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,27;MQ=60	GT:PL	1/1:192,81,0
+CM000666.2	2741861	.	T	C	17.9624	.	DP=6;SGB=-0.379885;RPBZ=-1.41421;SCBZ=-1.41421;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,0,0,1;MQ=60	GT:PL	0/1:51,0,101
+CM000666.2	2741872	.	A	G	17.9624	.	DP=6;SGB=-0.379885;RPBZ=0.707107;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,1,0;MQ=60	GT:PL	0/1:51,0,111
+CM000666.2	2741915	.	C	T	17.9624	.	DP=6;SGB=-0.379885;RPBZ=-1.41421;SCBZ=1.41421;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,0,0,1;MQ=60	GT:PL	0/1:51,0,101
+CM000666.2	7951402	.	T	C	76.4149	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=57	GT:PL	1/1:106,12,0
+CM000666.2	7951416	.	T	C	173.416	.	DP=8;VDB=0.02874;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,3;MQ=60	GT:PL	1/1:203,12,0
+CM000666.2	7951417	.	G	A	133.416	.	DP=8;VDB=0.0320192;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,3;MQ=60	GT:PL	1/1:163,12,0
+CM000666.2	7951527	.	G	A	13.5654	.	DP=4;VDB=0.02;SGB=-0.453602;BQBZ=-1;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,2,0,2;MQ=60	GT:PL	0/1:46,0,56
+CM000666.2	8030351	.	C	T	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000666.2	45663960	.	G	C	70.4148	.	DP=4;VDB=0.06;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:100,6,0
+CM000666.2	45663983	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000666.2	52862037	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000666.2	52862054	.	G	T	228.206	.	DP=253;VDB=0;SGB=-0.693147;RPBZ=0.692875;MQBZ=-0.248592;MQSBZ=0.451466;BQBZ=1.6977;SCBZ=1.17309;FS=0;MQ0F=0;AC=2;AN=2;DP4=11,0,146,32;MQ=59	GT:PL	1/1:255,255,0
+CM000666.2	52862105	.	G	A	228.135	.	DP=252;VDB=0;SGB=-0.693147;RPBZ=-1.04884;MQBZ=-0.283654;MQSBZ=0.452911;BQBZ=1.23938;SCBZ=0.283654;FS=0;MQ0F=0;AC=2;AN=2;DP4=13,1,143,31;MQ=59	GT:PL	1/1:255,203,0
+CM000666.2	69034697	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000666.2	78870946	.	G	A	8.17081	.	DP=16;VDB=0.018555;SGB=-0.590765;RPBZ=0.61568;MQBZ=2.35021;MQSBZ=-1.28569;BQBZ=-2.5186;SCBZ=-0.707107;FS=0;MQ0F=0.25;AC=1;AN=2;DP4=9,1,5,0;MQ=12	GT:PL	0/1:40,0,23
+CM000666.2	78870994	.	G	C	22.4221	.	DP=16;VDB=0.000103235;SGB=-0.662043;RPBZ=2.40027;MQBZ=-0.591904;BQBZ=-2.28635;FS=0;MQ0F=0.1875;AC=1;AN=2;DP4=6,0,9,0;MQ=18	GT:PL	0/1:55,0,61
+CM000666.2	83410462	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000666.2	83410518	.	caga	cAGaga	48.4146	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:78,6,0
+CM000666.2	98607023	.	T	G	140.416	.	DP=9;VDB=5.52906e-06;SGB=-0.662043;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,9,0;MQ=60	GT:PL	1/1:170,27,0
+CM000666.2	98607067	.	T	C	35.8618	.	DP=32;VDB=0.52;SGB=-0.453602;RPBZ=0.514874;BQBZ=0.377964;SCBZ=-1.02975;FS=0;MQ0F=0;AC=1;AN=2;DP4=6,8,1,1;MQ=60	GT:PL	0/1:72,0,255
+CM000666.2	98607156	.	C	T	225.417	.	DP=23;VDB=4.25352e-11;SGB=-0.689466;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,13;MQ=60	GT:PL	1/1:255,48,0
+CM000666.2	100394358	.	G	A	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:48,3,0
+CM000666.2	124463703	.	C	G	140.416	.	DP=6;VDB=0.0349627;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,2;MQ=60	GT:PL	1/1:170,9,0
+CM000666.2	124463706	.	T	G	140.416	.	DP=6;VDB=0.0312982;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,2;MQ=60	GT:PL	1/1:170,9,0
+CM000666.2	130094770	.	T	A	32.4168	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:62,6,0
+CM000666.2	130094773	.	t	tAA	45.4146	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:75,6,0
+CM000666.2	152326045	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000666.2	152326178	.	C	T	222.475	.	DP=259;VDB=0;SGB=-0.693147;RPBZ=-1.94359;MQBZ=-0.735735;MQSBZ=-7.46799;BQBZ=-1.92972;SCBZ=0.761538;FS=0;MQ0F=0;AC=2;AN=2;DP4=55,0,195,9;MQ=59	GT:PL	1/1:250,48,0
+CM000666.2	161811212	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000667.2	344523	.	T	C	157.105	.	DP=33;VDB=1.77712e-13;SGB=-0.692562;RPBZ=3.48337;MQBZ=0.301065;MQSBZ=1.50391;BQBZ=1.82432;SCBZ=-4.29347;FS=0;MQ0F=0.636364;AC=2;AN=2;DP4=5,0,21,1;MQ=11	GT:PL	1/1:184,32,0
+CM000667.2	344697	.	T	C	24.4299	.	DP=34;VDB=1.22017e-10;SGB=-0.693054;MQSBZ=-2.2896;FS=0;MQ0F=0.735294;AC=2;AN=2;DP4=0,0,5,23;MQ=2	GT:PL	1/1:54,84,0
+CM000667.2	1888908	.	G	GT	22.4391	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:52,6,0
+CM000667.2	25119614	.	C	G	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=58	GT:PL	1/1:92,9,0
+CM000667.2	25119615	.	T	A	57.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=58	GT:PL	1/1:87,9,0
+CM000667.2	25119721	.	A	C	135.416	.	DP=6;VDB=0.0221621;SGB=-0.511536;MQSBZ=1.41421;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=58	GT:PL	1/1:165,9,0
+CM000667.2	31994565	.	A	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000667.2	49602009	.	C	A	28.4205	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:58,3,0
+CM000667.2	49602021	.	A	T	28.4205	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:58,3,0
+CM000667.2	49602024	.	A	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:48,3,0
+CM000667.2	49602070	.	A	T	20.4535	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:50,3,0
+CM000667.2	49602073	.	G	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:48,3,0
+CM000667.2	49602076	.	C	T	28.4205	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:58,3,0
+CM000667.2	49602087	.	G	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:48,3,0
+CM000667.2	49602111	.	A	T	28.4205	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=58	GT:PL	1/1:58,3,0
+CM000667.2	60681267	.	A	T	76.4149	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:106,12,0
+CM000667.2	60681271	.	A	T	23.8672	.	DP=4;VDB=0.02;SGB=-0.453602;BQBZ=1.73205;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,2,0,2;MQ=60	GT:PL	0/1:56,0,9
+CM000667.2	60681272	.	A	G	13.5344	.	DP=4;VDB=0.02;SGB=-0.453602;BQBZ=0.408248;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,2,0,2;MQ=60	GT:PL	0/1:46,0,34
+CM000667.2	87159899	.	A	G	27.4222	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:57,6,0
+CM000667.2	97815903	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000667.2	112780787	.	T	C	107.698	.	DP=22;VDB=1.29641e-11;SGB=-0.691153;RPBZ=-2.12132;MQBZ=2.12132;MQSBZ=-0.218218;BQBZ=0.584998;SCBZ=-2.12132;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,3,0,18;MQ=59	GT:PL	0/1:143,0,29
+CM000667.2	112815435	.	A	C	66.2061	.	DP=43;VDB=4.49525e-10;SGB=-0.688148;BQBZ=-0.726273;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,1,0,15;MQ=60	GT:PL	1/1:93,35,0
+CM000667.2	112838346	.	G	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000667.2	112840073	.	G	A	222.397	.	DP=280;VDB=0;SGB=-0.693147;RPBZ=-1.45644;BQBZ=1.82821;SCBZ=0.954389;FS=0;MQ0F=0;AC=1;AN=2;DP4=141,5,125,4;MQ=60	GT:PL	0/1:255,0,255
+CM000667.2	112840162	.	G	A	113.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:143,18,0
+CM000667.2	134527623	.	A	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000667.2	134527662	.	G	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000667.2	137963481	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000667.2	139347666	.	ac	aCc	18.4763	.	INDEL;IDV=2;IMF=0.5;DP=4;VDB=0.02;SGB=-0.453602;RPBZ=-1.73205;SCBZ=-1.73205;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:48,6,0
+CM000667.2	149664975	.	C	A	130.75	.	DP=62;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,62;MQ=60	GT:PL	1/1:183,153,23
+CM000667.2	154587277	.	agaaagaaagaaggaaagaaagaaggaa	agaaagaaagaaggaa	90.4151	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.22;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000667.2	157739356	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000667.2	173937785	.	G	T	20.4535	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:50,6,0
+CM000667.2	173937936	.	C	A	32.4168	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:62,6,0
+CM000667.2	178563317	.	G	T	54.4146	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:84,9,0
+CM000668.2	371976	.	C	G	225.417	.	DP=12;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,2;MQ=60	GT:PL	1/1:255,18,0
+CM000668.2	372038	.	A	G	225.417	.	DP=12;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,2;MQ=60	GT:PL	1/1:255,18,0
+CM000668.2	372043	.	T	C	225.417	.	DP=12;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,2;MQ=60	GT:PL	1/1:255,18,0
+CM000668.2	7172042	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	7172045	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	7172046	.	T	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	7172052	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	7376484	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000668.2	7376492	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000668.2	7376498	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000668.2	8385855	.	TCACA	TCACACA	62.4147	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.5;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:92,6,0
+CM000668.2	12549224	.	T	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	20319234	.	G	C	225.417	.	DP=145;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,44,31;MQ=60	GT:PL	1/1:255,226,0
+CM000668.2	22632509	.	ctttttttttt	cttttttttt	8.13795	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:37,6,0
+CM000668.2	44542746	.	T	C	176.416	.	DP=48;VDB=7.12062e-27;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,48,0;MQ=60	GT:PL	1/1:206,144,0
+CM000668.2	44542749	.	C	T	175.416	.	DP=48;VDB=7.12062e-27;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,48,0;MQ=60	GT:PL	1/1:205,144,0
+CM000668.2	54770694	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000668.2	54770726	.	A	T	20.2676	.	DP=5;VDB=0.02;SGB=-0.453602;RPBZ=1.29099;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,2,0,2;MQ=60	GT:PL	0/1:53,0,90
+CM000668.2	70350002	.	T	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	79869806	.	G	A	14.3183	.	DP=8;SGB=-0.379885;RPBZ=0.57735;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,1,1,0;MQ=60	GT:PL	0/1:48,0,158
+CM000668.2	88442760	.	G	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	88442790	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000668.2	91912459	.	C	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:48,3,0
+CM000668.2	100535610	.	A	T	6.04682	.	DP=36;VDB=0.02;SGB=-0.453602;RPBZ=-0.353553;BQBZ=-1.19078;FS=0;MQ0F=0;AC=1;AN=2;DP4=6,10,1,1;MQ=60	GT:PL	0/1:42,0,255
+CM000668.2	104408420	.	tggggg	tgggg	9.88465	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:39,6,0
+CM000668.2	118650492	.	A	C	102.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:132,18,0
+CM000668.2	118650499	.	A	G	225.417	.	DP=11;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,2;MQ=60	GT:PL	1/1:255,18,0
+CM000668.2	118650592	.	C	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000668.2	135364819	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000668.2	135364821	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000668.2	135364825	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000668.2	170561924	.	A	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=40	GT:PL	1/1:37,3,0
+CM000669.2	1311056	.	A	G	225.417	.	DP=20;VDB=5.96667e-13;SGB=-0.692067;MQSBZ=1;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,10,10;MQ=59	GT:PL	1/1:255,60,0
+CM000669.2	1311082	.	A	G	225.417	.	DP=20;VDB=1.33451e-12;SGB=-0.692067;MQSBZ=1;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,10,10;MQ=59	GT:PL	1/1:255,60,0
+CM000669.2	2640610	.	T	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000669.2	2652964	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	5552805	.	G	A	222.158	.	DP=179;VDB=6.49976e-39;SGB=-0.693147;RPBZ=0.571595;MQBZ=-0.779194;MQSBZ=-0.935414;BQBZ=-0.187325;SCBZ=-0.708263;FS=0;MQ0F=0;AC=1;AN=2;DP4=14,20,28,28;MQ=59	GT:PL	0/1:255,0,255
+CM000669.2	5552836	.	G	T	194.416	.	DP=88;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,88;MQ=59	GT:PL	1/1:224,255,0
+CM000669.2	5552840	.	T	A	199.421	.	DP=88;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,88;MQ=59	GT:PL	1/1:229,255,0
+CM000669.2	24138216	.	A	G	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000669.2	24138234	.	T	C	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000669.2	24138254	.	T	C	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000669.2	30699307	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	30699340	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	42271584	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	44220808	.	C	G	121.415	.	DP=6;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:151,9,0
+CM000669.2	55181370	.	G	A	228.413	.	DP=311;VDB=0;SGB=-0.693147;RPBZ=0.417396;MQBZ=-0.199327;MQSBZ=2.16464;BQBZ=4.58021;SCBZ=1.37096;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,3,56,248;MQ=59	GT:PL	1/1:255,255,0
+CM000669.2	55191772	.	G	A	113.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:143,18,0
+CM000669.2	55743397	.	A	AT	225.417	.	INDEL;IDV=38;IMF=1;DP=38;VDB=1.13632e-19;SGB=-0.693143;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,36,2;MQ=60	GT:PL	1/1:255,114,0
+CM000669.2	56810631	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000669.2	76274402	.	C	T	225.417	.	DP=251;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,250,1;MQ=60	GT:PL	1/1:255,255,0
+CM000669.2	76274510	.	G	C	17.4923	.	DP=2;VDB=0.1;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:47,6,0
+CM000669.2	94106988	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	94107097	.	G	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	98301890	.	G	C	225.417	.	DP=164;VDB=2.24208e-44;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,38,44;MQ=60	GT:PL	1/1:255,247,0
+CM000669.2	98559424	.	tttccttccttccttccttcc	tttccttccttccttcc	44.4146	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:74,6,0
+CM000669.2	101216178	.	A	G	3.90298	.	DP=8;SGB=-0.379885;BQBZ=-1.73205;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,0,1,0;MQ=60	GT:PL	0/1:36,0,140
+CM000669.2	106225161	.	G	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	106225265	.	AGGGG	AGGGGG	19.4636	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:49,6,0
+CM000669.2	114551267	.	G	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:48,3,0
+CM000669.2	124298014	.	aaaaacaaaa	aaaaa	53.4146	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:83,6,0
+CM000669.2	139495910	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	154042149	.	T	A	54.4146	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=47	GT:PL	1/1:84,9,0
+CM000669.2	155228360	.	c	cT	24.4299	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:54,6,0
+CM000669.2	155228485	.	T	C	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000669.2	155228515	.	G	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000669.2	155253863	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000669.2	155253867	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000669.2	155253872	.	T	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000669.2	155253891	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000669.2	156389750	.	T	A	5.04173	.	DP=14;SGB=-0.379885;BQBZ=0.408248;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,3,1,0;MQ=60	GT:PL	0/1:39,0,255
+CM000670.2	24703505	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000670.2	24703677	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000670.2	48810596	.	A	G	13.0343	.	DP=6;SGB=-0.379885;RPBZ=-0.707107;MQBZ=-1.22474;MQSBZ=-1.22474;SCBZ=0.707107;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,0,1;MQ=57	GT:PL	0/1:46,0,107
+CM000670.2	48810670	.	T	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=55	GT:PL	1/1:67,6,0
+CM000670.2	48810671	.	G	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=55	GT:PL	1/1:67,6,0
+CM000670.2	48810680	.	A	G	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=55	GT:PL	1/1:67,6,0
+CM000670.2	48810683	.	T	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=55	GT:PL	1/1:67,6,0
+CM000670.2	60255993	.	C	T	27.4222	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:57,3,0
+CM000670.2	60255994	.	C	T	27.4222	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:57,3,0
+CM000670.2	60256001	.	C	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:48,3,0
+CM000670.2	60256012	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000670.2	60256014	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000670.2	60256022	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000670.2	60256028	.	C	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000670.2	60256029	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000670.2	60256033	.	G	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000670.2	60256034	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000670.2	60909898	.	CG	C	57.4147	.	INDEL;IDV=3;IMF=1;DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:87,9,0
+CM000670.2	60909947	.	T	G	17.9624	.	DP=6;SGB=-0.379885;RPBZ=-1.41421;SCBZ=1.41421;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,0,0,1;MQ=60	GT:PL	0/1:51,0,101
+CM000670.2	64378093	.	C	T	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:110,6,0
+CM000670.2	85510727	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000670.2	107126284	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000670.2	107126350	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000670.2	121610835	.	T	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000670.2	121610983	.	T	A	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000670.2	124924956	.	C	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000670.2	125427348	.	G	T	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000670.2	126821092	.	T	A	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000670.2	133244375	.	CG	C	41.4148	.	INDEL;IDV=3;IMF=1;DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:71,9,0
+CM000670.2	133244383	.	T	C	139.416	.	DP=6;VDB=0.0312982;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=60	GT:PL	1/1:169,9,0
+CM000670.2	134732419	.	G	A	222.396	.	DP=251;VDB=0;SGB=-0.693147;RPBZ=1.41091;BQBZ=0.110747;SCBZ=-0.912003;FS=0;MQ0F=0;AC=1;AN=2;DP4=40,33,40,26;MQ=60	GT:PL	0/1:255,0,255
+CM000670.2	134732480	.	C	A	200.398	.	DP=110;VDB=0;SGB=-0.693147;RPBZ=0.136083;BQBZ=2.32605;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,2,0,108;MQ=60	GT:PL	1/1:227,255,0
+CM000670.2	136701275	.	T	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000670.2	139652999	.	C	A	225.417	.	DP=38;VDB=1.29641e-11;SGB=-0.69168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,8,11;MQ=60	GT:PL	1/1:255,57,0
+CM000670.2	139653066	.	T	C	131.632	.	DP=38;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=1;AN=2;DP4=6,9,2,2;MQ=60	GT:PL	0/1:166,0,255
+CM000670.2	141133103	.	GT	G	15.5372	.	INDEL;IDV=3;IMF=0.5;DP=6;VDB=0.0221621;SGB=-0.511536;RPBZ=-2.23607;SCBZ=-2.23607;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:45,9,0
+CM000670.2	141648781	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000670.2	143264448	.	G	C	132.416	.	DP=8;VDB=1.33331e-05;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,8;MQ=60	GT:PL	1/1:162,24,0
+CM000671.2	5372699	.	T	A	225.417	.	DP=42;VDB=1.30483e-15;SGB=-0.692562;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,15,7;MQ=60	GT:PL	1/1:255,66,0
+CM000671.2	15377719	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000671.2	21974725	.	C	T	50.6376	.	DP=29;VDB=3.38703e-08;SGB=-0.676189;RPBZ=0.264472;MQBZ=0.856349;MQSBZ=-0.48795;BQBZ=-1.63115;SCBZ=-1.14635;FS=0;MQ0F=0;AC=1;AN=2;DP4=4,11,1,10;MQ=58	GT:PL	0/1:84,0,255
+CM000671.2	33676096	.	C	G	96.8854	.	DP=20;VDB=0.0257451;SGB=-0.556411;RPBZ=1.49976;MQBZ=-2.67519;MQSBZ=-1.12796;BQBZ=1.11012;SCBZ=2.94199;FS=0;MQ0F=0;AC=1;AN=2;DP4=7,1,3,1;MQ=55	GT:PL	0/1:130,0,234
+CM000671.2	33676108	.	C	A	96.6476	.	DP=22;VDB=0.0277111;SGB=-0.556411;RPBZ=1.80234;MQBZ=-2.67519;MQSBZ=0.106582;BQBZ=0.111803;SCBZ=2.34253;FS=0;MQ0F=0;AC=1;AN=2;DP4=4,4,3,1;MQ=55	GT:PL	0/1:130,0,255
+CM000671.2	33676121	.	G	A	96.5744	.	DP=22;VDB=0.0277111;SGB=-0.556411;RPBZ=1.80234;MQBZ=-2.67519;MQSBZ=0.106582;BQBZ=-0.111803;SCBZ=2.34253;FS=0;MQ0F=0;AC=1;AN=2;DP4=4,4,3,1;MQ=55	GT:PL	0/1:130,0,255
+CM000671.2	78710222	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000671.2	93259597	.	G	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000671.2	95747717	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000671.2	95747829	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000671.2	109013193	.	G	A	10.8394	.	DP=10;SGB=-0.379885;RPBZ=-1.22474;SCBZ=1.22474;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,1,0,1;MQ=60	GT:PL	0/1:45,0,196
+CM000671.2	113617276	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000671.2	120040840	.	G	T	225.417	.	DP=68;VDB=3.75937e-20;SGB=-0.693132;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,18,16;MQ=60	GT:PL	1/1:255,102,0
+CM000671.2	120218201	.	G	C	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000671.2	120218207	.	C	T	32.4168	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:62,6,0
+CM000671.2	130660169	.	T	A	225.417	.	DP=19;VDB=6.99472e-07;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,7,3;MQ=60	GT:PL	1/1:255,30,0
+CM000671.2	130892844	.	A	C	225.417	.	DP=12;VDB=0.00010357;SGB=-0.636426;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,2;MQ=60	GT:PL	1/1:255,21,0
+CM000671.2	130892952	.	T	C	14.3183	.	DP=8;SGB=-0.379885;RPBZ=0.471405;SCBZ=0.447214;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,2,1,0;MQ=60	GT:PL	0/1:48,0,158
+CM000671.2	133128265	.	C	G	225.417	.	DP=53;VDB=7.72576e-38;SGB=-0.693147;MQSBZ=0.914395;FS=0;MQ0F=0.0188679;AC=2;AN=2;DP4=0,0,32,21;MQ=57	GT:PL	1/1:255,160,0
+CM000671.2	134759906	.	C	G	99.4152	.	DP=5;VDB=0.00951951;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,0;MQ=60	GT:PL	1/1:129,15,0
+CM000671.2	135119726	.	C	A	17.9624	.	DP=6;SGB=-0.379885;RPBZ=-1.41421;SCBZ=1.22474;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,0,1;MQ=60	GT:PL	0/1:51,0,111
+CM000671.2	135605746	.	G	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000671.2	136309629	.	T	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000671.2	136309677	.	A	G	21.4353	.	DP=4;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,0,0,1;MQ=60	GT:PL	0/1:54,0,54
+CM000671.2	136312371	.	T	C	116.415	.	DP=11;VDB=2.26006e-08;SGB=-0.676189;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,11;MQ=60	GT:PL	1/1:146,33,0
+CM000671.2	136312379	.	C	A	145.416	.	DP=11;VDB=2.26006e-08;SGB=-0.676189;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,11;MQ=60	GT:PL	1/1:175,33,0
+CM000671.2	136360445	.	G	A	172.416	.	DP=10;VDB=0.00187095;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,3;MQ=60	GT:PL	1/1:202,15,0
+CM000671.2	136530626	.	G	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:48,3,0
+CM000671.2	137454315	.	C	A	60.4147	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:90,6,0
+CM000671.2	137454320	.	CT	C	31.4175	.	INDEL;IDV=4;IMF=1;DP=4;VDB=0.0279572;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,2;MQ=60	GT:PL	1/1:61,9,0
+CM000671.2	138020674	.	G	A	133.416	.	DP=6;VDB=0.00215942;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,4;MQ=60	GT:PL	1/1:163,15,0
+CM000672.2	2951019	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000672.2	2951025	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000672.2	2951026	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000672.2	2951033	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000672.2	3004396	.	T	G	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000672.2	8069428	.	T	C	124.169	.	DP=59;VDB=3.75937e-20;SGB=-0.69311;RPBZ=1.50104;BQBZ=3.06386;SCBZ=-1.50082;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,28,0,31;MQ=60	GT:PL	0/1:157,0,128
+CM000672.2	8069429	.	A	T	90.2016	.	DP=69;VDB=3.97126e-13;SGB=-0.692067;RPBZ=2.49135;BQBZ=2.87582;SCBZ=0.258361;FS=0;MQ0F=0;AC=1;AN=2;DP4=5,36,0,20;MQ=60	GT:PL	0/1:123,0,255
+CM000672.2	13655313	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	35461165	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	35632946	.	G	C	145.416	.	DP=11;VDB=2.8314e-08;SGB=-0.676189;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,11,0;MQ=60	GT:PL	1/1:175,33,0
+CM000672.2	35633131	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000672.2	35633311	.	G	GT	20.4194	.	INDEL;IDV=4;IMF=0.2;DP=20;VDB=0.0280461;SGB=-0.556411;RPBZ=-2.28068;SCBZ=0;FS=0;MQ0F=0;AC=1;AN=2;DP4=8,8,4,0;MQ=60	GT:PL	0/1:54,0,186
+CM000672.2	38450751	.	G	GA	42.4147	.	INDEL;IDV=84;IMF=0.976744;DP=86;VDB=9.80909e-45;SGB=-0.693147;RPBZ=-3.64138;SCBZ=-6.59612;FS=0;MQ0F=0.976744;AC=2;AN=2;DP4=0,0,10,74;MQ=0	GT:PL	1/1:72,253,0
+CM000672.2	48221978	.	ttggatggatggatggatggatggatggatggatggatggatggatagatggatggat	tTGGAtggatggatggatggatggatggatggatggatggatggatggatagatggatggat	65.4148	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.14;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:95,6,0
+CM000672.2	55010923	.	G	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000672.2	55010959	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	68758858	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	68758957	.	C	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	84036014	.	A	G	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000672.2	86107636	.	A	T	178.375	.	DP=87;VDB=0;SGB=-0.693147;MQBZ=2.37109;MQSBZ=2.37109;BQBZ=-1.13548;SCBZ=9.27362;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,0,0,86;MQ=38	GT:PL	1/1:205,229,0
+CM000672.2	90866579	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	90866587	.	G	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000672.2	93698775	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000672.2	97140720	.	G	A	132.285	.	DP=11;VDB=8.49811e-07;SGB=-0.670168;RPBZ=0.316228;BQBZ=1.65322;SCBZ=0.469042;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,0,10,0;MQ=60	GT:PL	1/1:159,20,0
+CM000672.2	97140726	.	C	G	186.416	.	DP=12;VDB=5.05034e-08;SGB=-0.676189;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,10,1;MQ=60	GT:PL	1/1:216,33,0
+CM000672.2	97140787	.	T	C	98.3382	.	DP=23;VDB=0.28399;SGB=-0.511536;RPBZ=-0.735024;BQBZ=1.24127;SCBZ=-0.806226;FS=0;MQ0F=0;AC=1;AN=2;DP4=8,2,2,1;MQ=60	GT:PL	0/1:132,0,255
+CM000672.2	97140926	.	A	C	85.415	.	DP=4;VDB=0.0249187;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:115,9,0
+CM000672.2	97140936	.	A	T	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000672.2	100276864	.	C	T	171.416	.	DP=10;VDB=0.00187095;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,4;MQ=49	GT:PL	1/1:201,15,0
+CM000672.2	102066291	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	117741903	.	A	C	225.417	.	DP=18;VDB=7.57771e-08;SGB=-0.691153;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,12;MQ=60	GT:PL	1/1:255,54,0
+CM000672.2	117741907	.	G	A	152.416	.	DP=12;VDB=2.26006e-08;SGB=-0.680642;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,12;MQ=60	GT:PL	1/1:182,36,0
+CM000672.2	117741914	.	T	G	154.416	.	DP=12;VDB=2.26006e-08;SGB=-0.680642;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,12;MQ=60	GT:PL	1/1:184,36,0
+CM000672.2	120397058	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000672.2	122447627	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000672.2	126917509	.	T	G	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000672.2	126917511	.	C	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000672.2	126917688	.	A	C	191.421	.	DP=75;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,75;MQ=60	GT:PL	1/1:221,223,0
+CM000672.2	131380981	.	G	A	83.415	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=60	GT:PL	1/1:113,12,0
+CM000672.2	131381153	.	G	A	83.415	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:113,12,0
+CM000672.2	131381154	.	A	C	83.415	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:113,12,0
+CM000672.2	131381156	.	G	T	83.415	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:113,12,0
+CM000672.2	133075316	.	A	T	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:92,9,0
+CM000672.2	133075329	.	C	T	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:92,9,0
+CM000672.2	133075475	.	A	G	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000672.2	133075484	.	C	G	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000673.2	128402	.	A	AT	228.402	.	INDEL;IDV=75;IMF=0.961538;DP=78;VDB=1.26117e-44;SGB=-0.693147;RPBZ=8.77496;SCBZ=-3.34909;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,3,45,30;MQ=60	GT:PL	1/1:255,186,0
+CM000673.2	128430	.	G	A	44.6959	.	DP=90;VDB=0.0058656;SGB=-0.556411;RPBZ=0.885261;MQBZ=0.446833;MQSBZ=-2.02312;BQBZ=0.646359;SCBZ=-0.525057;FS=0;MQ0F=0;AC=1;AN=2;DP4=27,14,3,1;MQ=59	GT:PL	0/1:82,0,255
+CM000673.2	128489	.	C	G	225.417	.	DP=90;VDB=1.37787e-25;SGB=-0.693147;MQSBZ=-1.48805;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,31,14;MQ=59	GT:PL	1/1:255,135,0
+CM000673.2	2154875	.	A	G	190.416	.	DP=8;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,2;MQ=60	GT:PL	1/1:220,12,0
+CM000673.2	2155002	.	C	T	190.416	.	DP=8;VDB=0.00992398;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,2;MQ=60	GT:PL	1/1:220,12,0
+CM000673.2	2155012	.	T	A	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000673.2	3459622	.	G	A	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000673.2	3459723	.	c	cT	15.5108	.	INDEL;IDV=2;IMF=0.5;DP=4;VDB=0.0312982;SGB=-0.453602;RPBZ=-1.73205;SCBZ=-1.73205;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,0,0,2;MQ=60	GT:PL	1/1:42,0,0
+CM000673.2	43806919	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000673.2	46868162	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000673.2	47148910	.	G	GAC	121.415	.	INDEL;IDV=3;IMF=1;DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:151,9,0
+CM000673.2	55991859	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=56	GT:PL	1/1:37,3,0
+CM000673.2	64162954	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000673.2	64345014	.	C	T	33.2427	.	DP=20;VDB=0.0058656;SGB=-0.556411;RPBZ=1.58114;BQBZ=-2;FS=0;MQ0F=0;AC=1;AN=2;DP4=8,8,2,2;MQ=60	GT:PL	0/1:68,0,255
+CM000673.2	64345051	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000673.2	64560154	.	C	G	113.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,6;MQ=60	GT:PL	1/1:143,18,0
+CM000673.2	69072560	.	A	T	62.4147	.	DP=3;VDB=0.0433485;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=52	GT:PL	1/1:92,9,0
+CM000673.2	69072561	.	C	A	62.4147	.	DP=3;VDB=0.045681;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=52	GT:PL	1/1:92,9,0
+CM000673.2	72826911	.	G	A	17.9624	.	DP=6;SGB=-0.379885;SCBZ=-0.707107;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,1,0;MQ=60	GT:PL	0/1:51,0,111
+CM000673.2	76202164	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000673.2	76202168	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000673.2	76626137	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000673.2	78751030	.	C	G	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000673.2	94053517	.	T	C	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000673.2	97522989	.	C	T	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000673.2	102561747	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000673.2	114568558	.	C	T	17.4219	.	DP=5;VDB=0.02;SGB=-0.453602;RPBZ=1;BQBZ=-1.22474;SCBZ=1.63299;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,2,0,2;MQ=60	GT:PL	0/1:50,0,67
+CM000673.2	115071542	.	T	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000673.2	115071553	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000673.2	116843221	.	T	A	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000673.2	116843227	.	A	C	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000673.2	120512237	.	C	T	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000673.2	120512240	.	C	T	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000673.2	129834502	.	aaca	aa	33.4163	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:63,6,0
+CM000674.2	174510	.	G	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000674.2	174577	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	2820138	.	A	G	21.4353	.	DP=4;SGB=-0.379885;RPBZ=-1;SCBZ=-1;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,0,0,1;MQ=60	GT:PL	0/1:54,0,54
+CM000674.2	2820260	.	G	T	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000674.2	21183015	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	21183019	.	G	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	21183034	.	T	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	21183062	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	25227272	.	T	G	225.417	.	DP=90;VDB=8.83957e-27;SGB=-0.693147;MQSBZ=-0.617213;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,21,24;MQ=53	GT:PL	1/1:255,135,0
+CM000674.2	25227287	.	A	G	221.616	.	DP=250;VDB=2.40694e-26;SGB=-0.693147;RPBZ=14.1023;MQBZ=-4.08591;MQSBZ=-3.57522;BQBZ=13.0135;SCBZ=-12.8273;FS=0;MQ0F=0;AC=1;AN=2;DP4=157,1,21,25;MQ=58	GT:PL	0/1:255,0,140
+CM000674.2	25227290	.	A	G	221.498	.	DP=253;VDB=2.47007e-26;SGB=-0.693147;RPBZ=13.6803;MQBZ=-4.19115;MQSBZ=-3.61179;BQBZ=14.0125;SCBZ=-12.2841;FS=0;MQ0F=0;AC=1;AN=2;DP4=161,1,20,25;MQ=58	GT:PL	0/1:255,0,159
+CM000674.2	25227296	.	C	T	154.645	.	DP=256;VDB=1.58254e-14;SGB=-0.693054;RPBZ=9.78228;MQBZ=-6.82515;MQSBZ=-3.53949;BQBZ=9.43227;SCBZ=-9.43429;FS=0;MQ0F=0;AC=1;AN=2;DP4=168,13,14,14;MQ=58	GT:PL	0/1:190,0,255
+CM000674.2	25227299	.	C	G	184.933	.	DP=256;VDB=1.15765e-16;SGB=-0.693097;RPBZ=9.97235;MQBZ=-6.55719;MQSBZ=-3.53949;BQBZ=9.02319;SCBZ=-9.07845;FS=0;MQ0F=0;AC=1;AN=2;DP4=168,11,14,16;MQ=58	GT:PL	0/1:220,0,255
+CM000674.2	25227302	.	A	T	173.844	.	DP=257;VDB=3.15227e-15;SGB=-0.693079;RPBZ=10.03;MQBZ=-5.62625;MQSBZ=-3.45935;BQBZ=8.8931;SCBZ=-9.60941;FS=0;MQ0F=0;AC=1;AN=2;DP4=169,12,13,16;MQ=58	GT:PL	0/1:209,0,255
+CM000674.2	25227314	.	C	T	81.9799	.	DP=260;VDB=2.00051e-13;SGB=-0.692914;RPBZ=8.08064;MQBZ=-6.77968;MQSBZ=-3.79977;BQBZ=7.79422;SCBZ=-8.02842;FS=0;MQ0F=0;AC=1;AN=2;DP4=171,16,12,13;MQ=58	GT:PL	0/1:118,0,255
+CM000674.2	25227320	.	C	T	88.0891	.	DP=262;VDB=1.38132e-13;SGB=-0.692914;RPBZ=8.10213;MQBZ=-6.20179;MQSBZ=-3.40621;BQBZ=8.88197;SCBZ=-7.83528;FS=0;MQ0F=0;AC=1;AN=2;DP4=172,16,12,13;MQ=58	GT:PL	0/1:124,0,255
+CM000674.2	25227326	.	T	G	92.0986	.	DP=264;VDB=2.55333e-13;SGB=-0.692976;RPBZ=8.20373;MQBZ=-6.07546;MQSBZ=-4.31104;BQBZ=8.34211;SCBZ=-7.90166;FS=0;MQ0F=0;AC=1;AN=2;DP4=171,17,12,14;MQ=58	GT:PL	0/1:128,0,255
+CM000674.2	25227414	.	T	A	142.273	.	DP=47;VDB=7.12062e-27;SGB=-0.693147;RPBZ=4.74342;MQBZ=1.14955;MQSBZ=-2.02482;BQBZ=0.519531;SCBZ=-6.78073;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,1,45,0;MQ=53	GT:PL	1/1:169,90,0
+CM000674.2	25245272	.	A	C	22.9206	.	DP=22;VDB=0.0221621;SGB=-0.511536;MQBZ=0.547723;MQSBZ=0.790569;BQBZ=-2.498;SCBZ=-3.4641;FS=0;MQ0F=0;AC=1;AN=2;DP4=5,5,3,0;MQ=59	GT:PL	0/1:58,0,255
+CM000674.2	25245351	.	C	G	67.649	.	DP=321;VDB=1.00282e-17;SGB=-0.693147;RPBZ=0.610539;MQBZ=1.10319;MQSBZ=-1.12002;BQBZ=-0.711171;SCBZ=-0.964159;FS=0;MQ0F=0;AC=1;AN=2;DP4=157,69,34,11;MQ=59	GT:PL	0/1:103,0,255
+CM000674.2	39226059	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000674.2	39226062	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000674.2	44275166	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000674.2	47986403	.	T	C	145.416	.	DP=10;VDB=6.99472e-07;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,10,0;MQ=60	GT:PL	1/1:175,30,0
+CM000674.2	47986412	.	G	T	225.417	.	DP=19;VDB=3.18719e-06;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,4;MQ=60	GT:PL	1/1:255,30,0
+CM000674.2	47986550	.	G	C	225.417	.	DP=20;VDB=2.02519e-06;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,5;MQ=60	GT:PL	1/1:255,30,0
+CM000674.2	53909065	.	G	C	105.415	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,2;MQ=60	GT:PL	1/1:135,12,0
+CM000674.2	54900452	.	T	G	225.417	.	DP=12;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,4;MQ=60	GT:PL	1/1:255,18,0
+CM000674.2	80524230	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000674.2	82942384	.	T	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	98955603	.	C	G	113.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:143,18,0
+CM000674.2	102569853	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	106247585	.	A	G	4.38466	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=32	GT:PL	1/1:32,3,0
+CM000674.2	107933512	.	C	A	225.417	.	DP=58;VDB=3.4779e-19;SGB=-0.693141;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,27,10;MQ=60	GT:PL	1/1:255,111,0
+CM000674.2	107933690	.	G	A	221.949	.	DP=46;VDB=0.439806;SGB=-0.670168;RPBZ=0.103114;MQBZ=1.10531;MQSBZ=-1.01905;BQBZ=-0.64474;SCBZ=1.19716;FS=0;MQ0F=0;AC=1;AN=2;DP4=5,12,4,6;MQ=58	GT:PL	0/1:255,0,255
+CM000674.2	107933746	.	A	C	53.4146	.	DP=21;VDB=9.17788e-10;SGB=-0.688148;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,13;MQ=60	GT:PL	1/1:83,45,0
+CM000674.2	113289907	.	T	A	83.415	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=60	GT:PL	1/1:113,12,0
+CM000674.2	120784012	.	ATTTT	ATTT	13.6076	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.28;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:43,6,0
+CM000674.2	120994314	.	G	C	30.4183	.	DP=4;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	123565120	.	CCAC	CC	85.415	.	INDEL;IDV=6;IMF=0.75;DP=8;VDB=0.000527421;SGB=-0.616816;RPBZ=2.16025;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:115,18,0
+CM000674.2	124582154	.	C	T	4.97023	.	DP=14;SGB=-0.379885;SCBZ=-0.866025;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,3,1,0;MQ=60	GT:PL	0/1:39,0,255
+CM000674.2	127594711	.	G	T	145.416	.	DP=10;VDB=6.99472e-07;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,10,0;MQ=60	GT:PL	1/1:175,30,0
+CM000674.2	130059567	.	cttttttttttttttt	ctttttttttttt	44.4146	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.14;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:74,6,0
+CM000674.2	131344225	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000674.2	132024716	.	G	A	222.333	.	DP=124;VDB=2.35341e-16;SGB=-0.693145;RPBZ=-1.65218;MQBZ=1.21767;MQSBZ=3.18921;BQBZ=-4.17264;SCBZ=1.99337;FS=0;MQ0F=0;AC=1;AN=2;DP4=12,11,10,31;MQ=58	GT:PL	0/1:255,0,255
+CM000675.2	20921563	.	C	G	225.417	.	DP=76;VDB=5.45323e-20;SGB=-0.693143;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,21,17;MQ=60	GT:PL	1/1:255,114,0
+CM000675.2	46863247	.	G	C	90.4151	.	DP=4;VDB=0.06;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000675.2	48078251	.	C	T	18.4764	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:48,3,0
+CM000675.2	58528484	.	C	A	44.4146	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:74,6,0
+CM000675.2	60029884	.	A	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000675.2	66688020	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000675.2	78458083	.	C	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000675.2	89543796	.	C	A	23.434	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:53,6,0
+CM000675.2	89992516	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000675.2	89992657	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000675.2	90551156	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000675.2	106955025	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000675.2	111185961	.	cgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgt	cGTGTgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgt,cGTGTGTgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgtgt	128.808	.	INDEL;IDV=26;IMF=0.52;DP=50;VDB=0.0643404;SGB=-0.670168;RPBZ=-3.40869;SCBZ=-3.49889;FS=0;MQ0F=0;AC=1,1;AN=2;DP4=2,2,5,5;MQ=60	GT:PL	1/2:189,50,83,105,0,138
+CM000675.2	111186064	.	GT	G	136.416	.	INDEL;IDV=29;IMF=0.966667;DP=30;VDB=1.25327e-14;SGB=-0.692914;RPBZ=-1.8735;MQBZ=5.38516;SCBZ=-1.82949;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,25;MQ=60	GT:PL	1/1:166,75,0
+CM000675.2	113584443	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000676.2	22790875	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=53	GT:PL	1/1:37,3,0
+CM000676.2	22790890	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=53	GT:PL	1/1:37,3,0
+CM000676.2	22790919	.	G	A	23.434	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=53	GT:PL	1/1:53,3,0
+CM000676.2	22790959	.	C	T	23.434	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=53	GT:PL	1/1:53,3,0
+CM000676.2	22846179	.	T	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000676.2	22846180	.	G	T	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000676.2	24404494	.	T	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000676.2	35360052	.	C	T	80.4149	.	DP=4;VDB=0.58;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:110,6,0
+CM000676.2	43089582	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000676.2	47171695	.	T	G	139.416	.	DP=6;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=60	GT:PL	1/1:169,9,0
+CM000676.2	49599137	.	T	G	83.415	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=60	GT:PL	1/1:113,12,0
+CM000676.2	54233917	.	T	G	190.416	.	DP=8;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,2;MQ=60	GT:PL	1/1:220,12,0
+CM000676.2	57522650	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000676.2	68364300	.	T	G	166.416	.	DP=32;VDB=3.75937e-20;SGB=-0.69312;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,32,0;MQ=60	GT:PL	1/1:196,96,0
+CM000676.2	68364306	.	T	G	225.417	.	DP=63;VDB=2.20418e-19;SGB=-0.69312;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,17,15;MQ=60	GT:PL	1/1:255,96,0
+CM000676.2	69497444	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000676.2	69497449	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000676.2	69497596	.	A	T	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000676.2	69497609	.	G	C	62.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:92,9,0
+CM000676.2	71855856	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000676.2	73252884	.	G	T	159.416	.	DP=20;VDB=2.63505e-13;SGB=-0.692067;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,20;MQ=60	GT:PL	1/1:189,60,0
+CM000676.2	73252888	.	C	T	166.416	.	DP=20;VDB=2.63505e-13;SGB=-0.692067;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,20;MQ=60	GT:PL	1/1:196,60,0
+CM000676.2	89275927	.	C	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000676.2	101077112	.	T	C	88.415	.	DP=13;VDB=2.26006e-08;SGB=-0.683931;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,13,0;MQ=60	GT:PL	1/1:118,39,0
+CM000676.2	104179820	.	T	G	27.4222	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=55	GT:PL	1/1:57,6,0
+CM000676.2	104306802	.	G	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000676.2	104694834	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000676.2	105157130	.	A	G	132.416	.	DP=8;VDB=1.33331e-05;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,8,0;MQ=60	GT:PL	1/1:162,24,0
+CM000676.2	105157161	.	C	T	225.417	.	DP=16;VDB=0.000815903;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,4;MQ=60	GT:PL	1/1:255,24,0
+CM000676.2	105157175	.	T	C	225.417	.	DP=16;VDB=0.000815903;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,4;MQ=60	GT:PL	1/1:255,24,0
+CM000676.2	105157275	.	T	C	132.416	.	DP=8;VDB=1.33331e-05;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,8;MQ=60	GT:PL	1/1:162,24,0
+CM000677.2	27682948	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000677.2	27725506	.	T	G	70.4148	.	DP=12;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=60	GT:PL	1/1:100,12,0
+CM000677.2	27725587	.	caaa	cAaaa	131.416	.	INDEL;IDV=12;IMF=1;DP=12;VDB=4.42314e-08;SGB=-0.676189;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,5;MQ=60	GT:PL	1/1:161,33,0
+CM000677.2	27725601	.	T	C	161.416	.	DP=12;VDB=0.000527421;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,2;MQ=60	GT:PL	1/1:191,18,0
+CM000677.2	28105481	.	tgggg	tGgggg	60.4147	.	INDEL;IDV=3;IMF=1;DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:90,9,0
+CM000677.2	28105589	.	G	C	71.4148	.	DP=6;VDB=0.0279572;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=60	GT:PL	1/1:101,9,0
+CM000677.2	33852030	.	T	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000677.2	73925337	.	C	G	225.417	.	DP=36;VDB=2.83149e-11;SGB=-0.69168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,13,6;MQ=60	GT:PL	1/1:255,57,0
+CM000677.2	73925444	.	G	A	26.4159	.	DP=36;VDB=0.02;SGB=-0.453602;BQBZ=0.746251;SCBZ=-0.396942;FS=0;MQ0F=0;AC=1;AN=2;DP4=11,6,1,1;MQ=60	GT:PL	0/1:63,0,255
+CM000677.2	75108779	.	C	A	67.4148	.	DP=3;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:97,6,0
+CM000677.2	75108790	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000677.2	79918431	.	C	CT	191.416	.	INDEL;IDV=76;IMF=0.503311;DP=151;VDB=2.38221e-44;SGB=-0.693147;RPBZ=-12.1682;SCBZ=-12.2082;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,76;MQ=60	GT:PL	1/1:221,229,0
+CM000677.2	79918439	.	C	T	4.38466	.	DP=76;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:32,12,0
+CM000677.2	80989754	.	A	G	4.97023	.	DP=14;SGB=-0.379885;RPBZ=0.557773;SCBZ=1.67332;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,4,1,0;MQ=60	GT:PL	0/1:39,0,255
+CM000677.2	80989883	.	A	C	124.416	.	DP=7;VDB=6.71664e-05;SGB=-0.636426;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,7;MQ=60	GT:PL	1/1:154,21,0
+CM000677.2	84081886	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000678.2	1078432	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000678.2	1102316	.	T	C	39.2487	.	DP=98;VDB=0.314313;SGB=-0.556411;RPBZ=-0.385961;BQBZ=0.52727;SCBZ=-0.385961;FS=0;MQ0F=0;AC=1;AN=2;DP4=27,18,2,2;MQ=60	GT:PL	0/1:77,0,255
+CM000678.2	1792208	.	A	G	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:110,6,0
+CM000678.2	4242033	.	G	T	124.416	.	DP=7;VDB=6.71664e-05;SGB=-0.636426;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,7,0;MQ=60	GT:PL	1/1:154,21,0
+CM000678.2	4694209	.	G	T	49.4146	.	DP=251;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,250,0;MQ=59	GT:PL	1/1:79,255,0
+CM000678.2	4694215	.	C	A	225.417	.	DP=252;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,252,0;MQ=59	GT:PL	1/1:255,255,0
+CM000678.2	4694340	.	G	C	31.4175	.	DP=5;VDB=0.00231828;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,0;MQ=60	GT:PL	1/1:61,15,0
+CM000678.2	11435638	.	C	A	182.416	.	DP=8;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,3;MQ=60	GT:PL	1/1:212,12,0
+CM000678.2	30372250	.	gc	g	75.4149	.	INDEL;IDV=5;IMF=1;DP=5;VDB=0.00187095;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,5;MQ=60	GT:PL	1/1:105,15,0
+CM000678.2	30372389	.	A	AG	168.416	.	INDEL;IDV=10;IMF=1;DP=10;VDB=2.02519e-06;SGB=-0.670168;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,5;MQ=60	GT:PL	1/1:198,30,0
+CM000678.2	30753901	.	G	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000678.2	50631898	.	T	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000678.2	50631903	.	A	T	62.4147	.	DP=3;VDB=0.0279572;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:92,9,0
+CM000678.2	50632031	.	C	T	117.306	.	DP=42;VDB=0.0408818;SGB=-0.556411;RPBZ=1.36527;SCBZ=-1.64856;FS=0;MQ0F=0;AC=1;AN=2;DP4=5,12,3,1;MQ=60	GT:PL	0/1:152,0,255
+CM000678.2	56855231	.	A	G	90.4151	.	DP=4;VDB=0.06;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000678.2	56855304	.	C	CT	22.4391	.	INDEL;IDV=2;IMF=0.5;DP=4;VDB=0.02;SGB=-0.453602;RPBZ=-1.73205;SCBZ=-1.73205;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:52,6,0
+CM000678.2	56855310	.	C	A	8.99921	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:38,6,0
+CM000678.2	58509294	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000678.2	67946391	.	G	A	225.417	.	DP=16;VDB=1.33331e-05;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,3;MQ=60	GT:PL	1/1:255,24,0
+CM000678.2	67946399	.	A	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000678.2	69132476	.	G	T	63.4147	.	DP=3;VDB=0.0249187;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,2;MQ=59	GT:PL	1/1:93,9,0
+CM000678.2	70380802	.	C	A	42.4147	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:72,12,0
+CM000678.2	72796983	.	T	TG	137.416	.	INDEL;IDV=7;IMF=1;DP=7;VDB=6.71664e-05;SGB=-0.636426;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,7,0;MQ=60	GT:PL	1/1:167,21,0
+CM000678.2	72797113	.	G	A	4.97023	.	DP=14;SGB=-0.379885;RPBZ=0.866025;SCBZ=-0.866025;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,3,1,0;MQ=60	GT:PL	0/1:39,0,255
+CM000678.2	80955263	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000678.2	84848152	.	A	G	225.417	.	DP=40;VDB=6.2101e-11;SGB=-0.692067;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,14;MQ=60	GT:PL	1/1:255,60,0
+CM000678.2	84848199	.	C	T	15.1408	.	DP=40;VDB=0.02;SGB=-0.453602;RPBZ=-0.95119;BQBZ=0.333333;SCBZ=-0.95119;FS=0;MQ0F=0;AC=1;AN=2;DP4=6,12,0,2;MQ=60	GT:PL	0/1:52,0,255
+CM000678.2	86549707	.	G	A	52.4146	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:82,9,0
+CM000678.2	88840046	.	T	G	166.416	.	DP=22;VDB=1.65233e-15;SGB=-0.692562;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,22;MQ=60	GT:PL	1/1:196,66,0
+CM000678.2	88840052	.	C	A	161.356	.	DP=21;VDB=2.63505e-13;SGB=-0.692067;BQBZ=1.99473;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,1,0,20;MQ=60	GT:PL	1/1:188,49,0
+CM000678.2	88924533	.	T	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000678.2	88924545	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000679.2	4536206	.	C	G	225.417	.	DP=18;VDB=5.52906e-06;SGB=-0.662043;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,4;MQ=60	GT:PL	1/1:255,27,0
+CM000679.2	4536217	.	A	G	225.417	.	DP=18;VDB=5.52906e-06;SGB=-0.662043;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,4;MQ=60	GT:PL	1/1:255,27,0
+CM000679.2	4536237	.	T	C	225.417	.	DP=18;VDB=5.52906e-06;SGB=-0.662043;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,4;MQ=60	GT:PL	1/1:255,27,0
+CM000679.2	4718551	.	T	G	154.416	.	DP=12;VDB=2.26006e-08;SGB=-0.680642;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,12,0;MQ=60	GT:PL	1/1:184,36,0
+CM000679.2	4718552	.	T	G	154.416	.	DP=12;VDB=2.26006e-08;SGB=-0.680642;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,12,0;MQ=60	GT:PL	1/1:184,36,0
+CM000679.2	6194199	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=57	GT:PL	1/1:37,3,0
+CM000679.2	6194201	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=57	GT:PL	1/1:37,3,0
+CM000679.2	6194214	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=57	GT:PL	1/1:37,3,0
+CM000679.2	6194264	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=57	GT:PL	1/1:37,3,0
+CM000679.2	6194361	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=57	GT:PL	1/1:37,3,0
+CM000679.2	7675964	.	C	A	43.9841	.	DP=6;VDB=0.0221621;SGB=-0.511536;BQBZ=2.23607;SCBZ=-2.23607;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,3,3,0;MQ=60	GT:PL	0/1:77,0,12
+CM000679.2	7676154	.	G	C	222.242	.	DP=283;VDB=0;SGB=-0.693147;RPBZ=-2.98654;MQBZ=-1.24385;MQSBZ=-1.5977;BQBZ=2.08948;SCBZ=-1.77663;FS=0;MQ0F=0;AC=1;AN=2;DP4=109,55,85,21;MQ=59	GT:PL	0/1:255,0,255
+CM000679.2	8980461	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000679.2	18017646	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000679.2	19681507	.	A	G	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000679.2	19681587	.	G	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000679.2	30389028	.	C	A	44.4146	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:74,9,0
+CM000679.2	30389097	.	C	T	139.416	.	DP=6;VDB=0.0279572;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=60	GT:PL	1/1:169,9,0
+CM000679.2	31724576	.	C	T	225.417	.	DP=96;VDB=1.66781e-06;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,21,27;MQ=60	GT:PL	1/1:255,144,0
+CM000679.2	33091380	.	G	A	128.416	.	DP=6;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=60	GT:PL	1/1:158,9,0
+CM000679.2	39723924	.	C	T	117.085	.	DP=37;VDB=4.67041e-20;SGB=-0.69312;RPBZ=5.54476;BQBZ=2.30852;SCBZ=-5.54476;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,5,0,32;MQ=60	GT:PL	1/1:144,9,0
+CM000679.2	41518945	.	T	C	101.156	.	DP=24;VDB=0.0221621;SGB=-0.511536;SCBZ=0.323669;FS=0;MQ0F=0;AC=1;AN=2;DP4=5,4,2,1;MQ=60	GT:PL	0/1:135,0,255
+CM000679.2	45228034	.	G	A	27.4222	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:57,6,0
+CM000679.2	47885555	.	A	C	32.4168	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:62,6,0
+CM000679.2	47885556	.	G	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000679.2	58083831	.	G	A	72.2273	.	DP=10;VDB=0.02;SGB=-0.453602;RPBZ=-0.816497;SCBZ=0.333333;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,1,1,1;MQ=60	GT:PL	0/1:105,0,155
+CM000679.2	58083937	.	C	G	74.4149	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:104,12,0
+CM000679.2	58360749	.	T	C	23.4237	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,2,0,2;MQ=60	GT:PL	0/1:56,0,56
+CM000679.2	58360751	.	G	A	23.8672	.	DP=4;VDB=0.02;SGB=-0.453602;BQBZ=1.73205;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,2,0,2;MQ=60	GT:PL	0/1:56,0,9
+CM000679.2	58360754	.	A	T	57.8053	.	DP=9;VDB=0.0058656;SGB=-0.556411;RPBZ=2.82843;BQBZ=2.68328;SCBZ=-2.82843;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,5,0,4;MQ=60	GT:PL	0/1:91,0,29
+CM000679.2	67025735	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000679.2	76401241	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000679.2	76540120	.	G	A	25.4267	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:55,6,0
+CM000679.2	76540124	.	G	T	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000679.2	76540127	.	T	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000679.2	80094807	.	CA	C	66.4148	.	INDEL;IDV=3;IMF=1;DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=60	GT:PL	1/1:96,9,0
+CM000679.2	81071802	.	T	A	209.417	.	DP=96;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,96,0;MQ=60	GT:PL	1/1:239,255,0
+CM000679.2	81071966	.	G	T	130.687	.	DP=96;VDB=2.85463e-09;SGB=-0.693054;RPBZ=0.337312;BQBZ=-0.539829;SCBZ=1.31389;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,61,1,27;MQ=60	GT:PL	0/1:164,0,255
+CM000679.2	81072107	.	GT	G	69.4148	.	INDEL;IDV=5;IMF=0.714286;DP=7;VDB=0.00231828;SGB=-0.590765;RPBZ=-2.0292;SCBZ=-2.0292;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,5;MQ=60	GT:PL	1/1:99,15,0
+CM000679.2	81192598	.	G	C	34.5878	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:91,34,28
+CM000680.2	5328825	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000680.2	8916580	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000680.2	24488122	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000680.2	32770128	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000680.2	32770132	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000680.2	39565631	.	T	G	20.4535	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=25	GT:PL	1/1:50,6,0
+CM000680.2	39565737	.	A	T	15.5373	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=25	GT:PL	1/1:45,6,0
+CM000680.2	39565738	.	G	C	15.5373	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=25	GT:PL	1/1:45,6,0
+CM000680.2	51065462	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000680.2	51078308	.	A	T	90.9646	.	DP=15;VDB=2.26006e-08;SGB=-0.676189;RPBZ=-3.10242;BQBZ=1.65831;SCBZ=-3.74166;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,1,4,7;MQ=60	GT:PL	0/1:137,13,81
+CM000680.2	58550289	.	G	A	11.7172	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=41	GT:PL	1/1:41,3,0
+CM000680.2	58550296	.	C	T	11.7172	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=41	GT:PL	1/1:41,3,0
+CM000680.2	58550325	.	T	C	11.7172	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=41	GT:PL	1/1:41,3,0
+CM000680.2	58550333	.	C	A	11.7172	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=41	GT:PL	1/1:41,3,0
+CM000680.2	58550356	.	T	C	11.7172	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=41	GT:PL	1/1:41,3,0
+CM000680.2	58550373	.	C	T	11.7172	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=41	GT:PL	1/1:41,3,0
+CM000680.2	58550378	.	C	T	11.7172	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=41	GT:PL	1/1:41,3,0
+CM000680.2	58945077	.	T	G	225.417	.	DP=22;VDB=2.26006e-08;SGB=-0.676189;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,6;MQ=60	GT:PL	1/1:255,33,0
+CM000680.2	60400091	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000680.2	60400241	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000680.2	79804479	.	T	C	140.416	.	DP=6;VDB=0.0249187;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,2;MQ=60	GT:PL	1/1:170,9,0
+CM000680.2	79804487	.	C	A	57.4147	.	DP=3;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,3;MQ=60	GT:PL	1/1:87,9,0
+CM000681.2	1094510	.	G	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000681.2	1094520	.	C	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000681.2	1221303	.	G	A	222.404	.	DP=254;VDB=1.4013e-45;SGB=-0.693147;RPBZ=1.42787;BQBZ=-0.171413;SCBZ=-0.046948;FS=0;MQ0F=0;AC=1;AN=2;DP4=57,23,61,23;MQ=60	GT:PL	0/1:255,0,255
+CM000681.2	2099357	.	C	T	101.156	.	DP=24;VDB=0.301053;SGB=-0.511536;RPBZ=0.971008;SCBZ=-0.971008;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,6,2,1;MQ=60	GT:PL	0/1:135,0,255
+CM000681.2	2099363	.	C	T	101.156	.	DP=24;VDB=0.301053;SGB=-0.511536;RPBZ=-0.323669;SCBZ=0.323669;FS=0;MQ0F=0;AC=1;AN=2;DP4=4,5,1,2;MQ=60	GT:PL	0/1:135,0,255
+CM000681.2	3124307	.	CT	CTT	17.4922	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:47,6,0
+CM000681.2	3445723	.	C	A	182.416	.	DP=10;VDB=0.00187095;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,0;MQ=60	GT:PL	1/1:212,15,0
+CM000681.2	4014864	.	G	A	65.5231	.	DP=14;VDB=0.1;SGB=-0.453602;RPBZ=1.39338;SCBZ=-0.216025;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,2,1,1;MQ=60	GT:PL	0/1:99,0,241
+CM000681.2	4014899	.	GT	G	59.4147	.	INDEL;IDV=7;IMF=0.5;DP=14;VDB=9.50611e-05;SGB=-0.636426;RPBZ=-3.2315;SCBZ=-3.40321;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,7;MQ=60	GT:PL	1/1:89,21,0
+CM000681.2	5772614	.	CT	C	76.4149	.	INDEL;IDV=4;IMF=1;DP=4;VDB=0.00671048;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,0;MQ=60	GT:PL	1/1:106,12,0
+CM000681.2	5772725	.	G	A	228.414	.	DP=240;VDB=0;SGB=-0.693147;RPBZ=3.48119;BQBZ=4.25589;SCBZ=0.253695;FS=0;MQ0F=0;AC=2;AN=2;DP4=3,0,237,0;MQ=60	GT:PL	1/1:255,255,0
+CM000681.2	6007915	.	C	T	219.008	.	DP=240;VDB=1.29641e-11;SGB=-0.690438;RPBZ=0.82283;BQBZ=-2.28824;SCBZ=-0.389976;FS=0;MQ0F=0;AC=1;AN=2;DP4=53,50,10,7;MQ=60	GT:PL	0/1:255,0,255
+CM000681.2	6007917	.	A	G	11.259	.	DP=240;VDB=5.52906e-06;SGB=-0.662043;RPBZ=0.576719;MQBZ=0.284747;MQSBZ=-1.03391;BQBZ=0.883871;SCBZ=1.79744;FS=0;MQ0F=0;AC=1;AN=2;DP4=60,51,2,7;MQ=59	GT:PL	0/1:49,0,255
+CM000681.2	6214464	.	C	CT	111.415	.	INDEL;IDV=13;IMF=0.5;DP=26;VDB=2.26006e-08;SGB=-0.680642;RPBZ=-5;SCBZ=-5;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,12;MQ=60	GT:PL	1/1:141,36,0
+CM000681.2	8867501	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000681.2	8867506	.	G	A	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000681.2	12838860	.	C	T	32.4168	.	DP=2;VDB=0.06;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:62,6,0
+CM000681.2	13013227	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000681.2	15179170	.	G	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000681.2	15557566	.	Cg	C	15.5372	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:45,6,0
+CM000681.2	15614347	.	T	G	225.417	.	DP=72;VDB=0.0924902;SGB=-0.693143;MQSBZ=-0.921643;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,22,16;MQ=55	GT:PL	1/1:255,114,0
+CM000681.2	15614398	.	C	G	222.09	.	DP=45;VDB=0.957255;SGB=-0.688148;RPBZ=1.93826;MQBZ=1.86501;MQSBZ=-0.305234;BQBZ=0.644061;SCBZ=-0.854705;FS=0;MQ0F=0;AC=1;AN=2;DP4=5,4,9,6;MQ=58	GT:PL	0/1:255,0,255
+CM000681.2	15614417	.	C	T	167.677	.	DP=38;VDB=0.89379;SGB=-0.651104;RPBZ=-0.642746;MQBZ=0.96148;MQSBZ=0.408088;BQBZ=-0.0292443;SCBZ=-1.83012;FS=0;MQ0F=0;AC=1;AN=2;DP4=7,11,2,6;MQ=58	GT:PL	0/1:201,0,255
+CM000681.2	15614423	.	C	T	17.1086	.	DP=38;VDB=0.00215942;SGB=-0.590765;RPBZ=3.39826;MQBZ=-1.19634;MQSBZ=0.540833;BQBZ=-2.5451;SCBZ=2.80218;FS=0;MQ0F=0;AC=1;AN=2;DP4=8,13,0,5;MQ=58	GT:PL	0/1:53,0,255
+CM000681.2	15614434	.	a	aG	40.2589	.	INDEL;IDV=8;IMF=0.195122;DP=41;VDB=0.664773;SGB=-0.651104;RPBZ=-0.396067;MQBZ=-0.582931;MQSBZ=1.58114;SCBZ=-2.33978;FS=0;MQ0F=0;AC=1;AN=2;DP4=5,9,4,4;MQ=59	GT:PL	0/1:73,0,103
+CM000681.2	15614525	.	CT	C	124.384	.	INDEL;IDV=18;IMF=0.62069;DP=29;VDB=3.37775e-10;SGB=-0.691153;RPBZ=-4.54474;SCBZ=-3.94123;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,0,0,18;MQ=60	GT:PL	1/1:151,44,0
+CM000681.2	17493922	.	G	A	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:110,6,0
+CM000681.2	17493966	.	A	G	21.4353	.	DP=4;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,0,1,0;MQ=60	GT:PL	0/1:54,0,54
+CM000681.2	17784920	.	A	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000681.2	17855860	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000681.2	18740305	.	A	G	170.416	.	DP=35;VDB=3.75937e-20;SGB=-0.693136;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,35,0;MQ=60	GT:PL	1/1:200,105,0
+CM000681.2	18740306	.	A	T	170.416	.	DP=35;VDB=3.75937e-20;SGB=-0.693136;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,35,0;MQ=60	GT:PL	1/1:200,105,0
+CM000681.2	18740401	.	A	C	165.416	.	DP=35;VDB=3.75937e-20;SGB=-0.693136;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,35;MQ=60	GT:PL	1/1:195,105,0
+CM000681.2	19278462	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000681.2	19278531	.	C	T	22.3071	.	DP=252;VDB=0.016189;SGB=-0.683931;RPBZ=0.0659477;BQBZ=-1.23448;SCBZ=-0.316228;FS=0;MQ0F=0;AC=1;AN=2;DP4=80,50,8,5;MQ=60	GT:PL	0/1:60,0,255
+CM000681.2	19282879	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000681.2	19637529	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000681.2	23416071	.	CAAA	CAA	19.1454	.	INDEL;IDV=4;IMF=0.4;DP=10;VDB=6.99472e-07;SGB=-0.556411;SCBZ=0.46291;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,3,2,2;MQ=60	GT:PL	0/1:52,0,100
+CM000681.2	23416140	.	G	C	168.416	.	DP=10;VDB=0.00187095;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,3,2;MQ=60	GT:PL	1/1:198,15,0
+CM000681.2	32072047	.	A	G	26.1748	.	DP=38;VDB=0.14;SGB=-0.453602;RPBZ=-0.782691;SCBZ=0.782691;FS=0;MQ0F=0;AC=1;AN=2;DP4=13,4,1,1;MQ=60	GT:PL	0/1:63,0,255
+CM000681.2	36151438	.	A	C	44.4146	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:74,6,0
+CM000681.2	49057641	.	A	T	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000681.2	49475670	.	C	A	161.416	.	DP=15;VDB=5.54297e-10;SGB=-0.688148;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,15,0;MQ=60	GT:PL	1/1:191,45,0
+CM000681.2	49475675	.	A	T	158.416	.	DP=15;VDB=1.26752e-09;SGB=-0.688148;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,15,0;MQ=60	GT:PL	1/1:188,45,0
+CM000681.2	49475708	.	G	C	193.239	.	DP=31;VDB=1.65033e-07;SGB=-0.680642;RPBZ=4.28292;MQBZ=0.794719;MQSBZ=-0.968246;BQBZ=0.794719;FS=0;MQ0F=0.0322581;AC=1;AN=2;DP4=9,10,6,6;MQ=58	GT:PL	0/1:226,0,255
+CM000681.2	56645276	.	T	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000681.2	58545910	.	A	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000681.2	58545918	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000682.2	3455487	.	G	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000682.2	34045506	.	AGGGCCCCGAGGTCCATTGGGC	AGGGC	90.4151	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000682.2	36368791	.	T	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000682.2	36368873	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000682.2	37511248	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000682.2	37511266	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000682.2	48126615	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000682.2	48218345	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000682.2	48218346	.	C	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000682.2	54797239	.	ATTTAAGTTTAAGT	ATTTAAGT	68.4148	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.1;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:98,6,0
+CM000682.2	58890516	.	G	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:67,6,0
+CM000682.2	61372329	.	C	G	28.3487	.	DP=36;VDB=0.02;SGB=-0.453602;SCBZ=-0.399751;FS=0;MQ0F=0;AC=1;AN=2;DP4=6,10,1,1;MQ=60	GT:PL	0/1:65,0,255
+CM000682.2	62590314	.	C	G	104.115	.	DP=45;VDB=7.12062e-27;SGB=-0.693146;BQBZ=-0.693577;FS=0;MQ0F=0;AC=2;AN=2;DP4=2,1,42,0;MQ=60	GT:PL	1/1:131,29,0
+CM000682.2	62610084	.	A	G	222.329	.	DP=179;VDB=6.66378e-19;SGB=-0.693147;RPBZ=0.286018;BQBZ=1.97344;SCBZ=-3.96482;FS=0;MQ0F=0;AC=1;AN=2;DP4=19,21,19,32;MQ=60	GT:PL	0/1:255,0,255
+CM000682.2	62610125	.	T	C	222.008	.	DP=162;VDB=3.85213e-16;SGB=-0.69311;RPBZ=3.39046;MQBZ=-1.31982;MQSBZ=-0.757677;BQBZ=-1.66188;SCBZ=5.63151;FS=0;MQ0F=0;AC=1;AN=2;DP4=19,35,12,19;MQ=59	GT:PL	0/1:255,0,255
+CM000682.2	62610127	.	C	T	221.999	.	DP=162;VDB=3.53426e-16;SGB=-0.69311;RPBZ=3.39046;MQBZ=-1.31982;MQSBZ=-0.757677;BQBZ=-1.72717;SCBZ=5.23405;FS=0;MQ0F=0;AC=1;AN=2;DP4=19,35,12,19;MQ=59	GT:PL	0/1:255,0,255
+CM000682.2	62610157	.	GCT	G	189.416	.	INDEL;IDV=53;IMF=0.963636;DP=55;VDB=2.8026e-45;SGB=-0.693147;RPBZ=-4.11543;SCBZ=-4.77872;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,51;MQ=60	GT:PL	1/1:219,154,0
+CM000682.2	62658618	.	G	T	113.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:143,18,0
+CM000682.2	62658623	.	T	C	113.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:143,18,0
+CM000682.2	62658725	.	T	C	68.893	.	DP=12;VDB=0.32;SGB=-0.453602;RPBZ=0.559017;SCBZ=-0.559017;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,3,1,1;MQ=60	GT:PL	0/1:102,0,195
+CM000683.2	20523970	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000683.2	31386364	.	A	C	174.416	.	DP=44;VDB=7.12062e-27;SGB=-0.693146;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,44;MQ=60	GT:PL	1/1:204,132,0
+CM000683.2	31386369	.	C	T	174.416	.	DP=44;VDB=7.12062e-27;SGB=-0.693146;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,44;MQ=60	GT:PL	1/1:204,132,0
+CM000683.2	40990646	.	C	G	225.417	.	DP=16;VDB=1.33331e-05;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,4;MQ=60	GT:PL	1/1:255,24,0
+CM000683.2	40990742	.	C	G	122.415	.	DP=8;VDB=1.33331e-05;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,8;MQ=60	GT:PL	1/1:152,24,0
+CM000683.2	42142421	.	T	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=49	GT:PL	1/1:67,6,0
+CM000683.2	42142453	.	G	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=49	GT:PL	1/1:67,6,0
+CM000683.2	42281541	.	AG	AGG	21.4454	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:51,6,0
+CM000684.2	16572067	.	G	A	54.419	.	DP=5;VDB=0.00187095;SGB=-0.590765;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,5;MQ=51	GT:PL	1/1:84,12,0
+CM000684.2	16572211	.	C	A	228.426	.	DP=257;VDB=0;SGB=-0.693147;RPBZ=3.77629;MQBZ=2.75267;MQSBZ=-2.6856;BQBZ=3.36288;SCBZ=-5.3338;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,1,236,16;MQ=54	GT:PL	1/1:255,255,0
+CM000684.2	16572218	.	T	A	82.415	.	DP=235;VDB=0;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,235,0;MQ=54	GT:PL	1/1:112,255,0
+CM000684.2	17139745	.	A	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:30,3,0
+CM000684.2	19150145	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000684.2	19150161	.	T	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000684.2	20564616	.	G	C	225.421	.	DP=166;VDB=4.26177e-40;SGB=-0.693147;MQSBZ=-0.601417;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,17,47;MQ=59	GT:PL	1/1:255,190,0
+CM000684.2	20564619	.	G	C	228.316	.	DP=166;VDB=4.01444e-41;SGB=-0.693147;RPBZ=-0.30532;MQBZ=-0.124035;MQSBZ=-0.589015;BQBZ=-0.96261;SCBZ=1.33576;FS=0;MQ0F=0;AC=2;AN=2;DP4=1,0,16,49;MQ=59	GT:PL	1/1:255,151,0
+CM000684.2	21677624	.	T	G	24.4299	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=27	GT:PL	1/1:54,6,0
+CM000684.2	21677626	.	C	T	24.4299	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=27	GT:PL	1/1:54,6,0
+CM000684.2	21677631	.	A	G	24.4299	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=27	GT:PL	1/1:54,6,0
+CM000684.2	21721365	.	G	C	225.417	.	DP=56;VDB=1.57389e-15;SGB=-0.693054;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,13,15;MQ=60	GT:PL	1/1:255,84,0
+CM000684.2	21721425	.	ctttttttttttttttt	ctttttt	228.402	.	INDEL;IDV=52;IMF=0.928571;DP=56;VDB=2.66247e-44;SGB=-0.693147;RPBZ=5.43848;SCBZ=1.85961;FS=0;MQ0F=0;AC=2;AN=2;DP4=2,1,26,26;MQ=60	GT:PL	1/1:255,121,0
+CM000684.2	24118769	.	C	G	68.4148	.	DP=4;VDB=0.0058656;SGB=-0.556411;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:98,12,0
+CM000684.2	24244482	.	A	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=30	GT:PL	1/1:30,3,0
+CM000684.2	27798906	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=54	GT:PL	1/1:37,3,0
+CM000684.2	27798912	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=54	GT:PL	1/1:37,3,0
+CM000684.2	29224235	.	C	CT	146.416	.	INDEL;IDV=8;IMF=0.888889;DP=9;VDB=1.33331e-05;SGB=-0.651104;RPBZ=2.82843;SCBZ=-2.82843;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,8,0;MQ=60	GT:PL	1/1:176,24,0
+CM000684.2	29224328	.	A	C	225.417	.	DP=16;VDB=1.33331e-05;SGB=-0.651104;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,3;MQ=60	GT:PL	1/1:255,24,0
+CM000684.2	32203330	.	G	A	7.66682	.	DP=12;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=3,2,0,1;MQ=60	GT:PL	0/1:42,0,243
+CM000684.2	36278261	.	A	G	17.9624	.	DP=6;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,0,1;MQ=60	GT:PL	0/1:51,0,111
+CM000684.2	38111027	.	T	C	17.9624	.	DP=6;SGB=-0.379885;SCBZ=1.41421;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,0,0,1;MQ=60	GT:PL	0/1:51,0,101
+CM000684.2	38111040	.	G	A	139.416	.	DP=6;VDB=0.0221621;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=60	GT:PL	1/1:169,9,0
+CM000684.2	39618338	.	T	G	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000684.2	39618346	.	T	G	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL	1/1:67,6,0
+CM000684.2	39618418	.	C	T	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000684.2	39618457	.	G	A	21.4353	.	DP=4;SGB=-0.379885;FS=0;MQ0F=0;AC=1;AN=2;DP4=0,1,0,1;MQ=60	GT:PL	0/1:54,0,54
+CM000684.2	41906107	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+CM000684.2	43561439	.	C	T	108.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:138,18,0
+CM000684.2	43561447	.	T	G	225.417	.	DP=11;VDB=0.000527421;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,4;MQ=60	GT:PL	1/1:255,18,0
+CM000684.2	43561485	.	A	G	7.66682	.	DP=12;SGB=-0.379885;RPBZ=-0.707107;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,3,0,1;MQ=60	GT:PL	0/1:42,0,244
+CM000684.2	45494301	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=42	GT:PL	1/1:37,3,0
+CM000684.2	45494305	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=42	GT:PL	1/1:37,3,0
+CM000684.2	45494310	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=42	GT:PL	1/1:37,3,0
+CM000684.2	45494311	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=42	GT:PL	1/1:37,3,0
+CM000684.2	45494323	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=42	GT:PL	1/1:37,3,0
+CM000684.2	45494332	.	A	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=42	GT:PL	1/1:37,3,0
+CM000684.2	48635657	.	T	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000684.2	49050003	.	A	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000684.2	50011576	.	A	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000684.2	50011585	.	C	T	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000685.2	6226939	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000685.2	8856445	.	A	G	176.416	.	DP=49;VDB=7.12062e-27;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,48,0;MQ=59	GT:PL	1/1:206,144,0
+CM000685.2	8856451	.	G	GT	197.416	.	INDEL;IDV=50;IMF=1;DP=50;VDB=1.16987e-31;SGB=-0.693147;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,50,0;MQ=59	GT:PL	1/1:227,151,0
+CM000685.2	33206403	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:60,3,0
+CM000685.2	49198943	.	C	G	113.415	.	DP=6;VDB=0.000411984;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:143,18,0
+CM000685.2	49198947	.	A	C	108.415	.	DP=6;VDB=0.000481013;SGB=-0.616816;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,6,0;MQ=60	GT:PL	1/1:138,18,0
+CM000685.2	49199019	.	A	G	7.76415	.	DP=12;SGB=-0.379885;RPBZ=1.58114;BQBZ=0.447214;SCBZ=1.58114;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,3,1,0;MQ=60	GT:PL	0/1:42,0,234
+CM000685.2	52626752	.	ttt	tTTCGtt	79.4149	.	INDEL;IDV=4;IMF=1;DP=4;VDB=0.0714862;SGB=-0.511536;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,1;MQ=54	GT:PL	1/1:109,9,0
+CM000685.2	52626773	.	T	C	74.4149	.	DP=4;VDB=0.22;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=54	GT:PL	1/1:104,6,0
+CM000685.2	52626822	.	G	A	78.4149	.	DP=4;VDB=0.26;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=54	GT:PL	1/1:108,6,0
+CM000685.2	52626848	.	A	C	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=54	GT:PL	1/1:67,6,0
+CM000685.2	56066859	.	A	G	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000685.2	56066861	.	G	A	80.4149	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=60	GT:PL	1/1:110,6,0
+CM000685.2	56581607	.	tg	tGg	28.4205	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=32	GT:PL	1/1:58,6,0
+CM000685.2	64807539	.	tg	t	80.4149	.	INDEL;IDV=8;IMF=1;DP=8;VDB=0.000122777;SGB=-0.636426;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,4,3;MQ=60	GT:PL	1/1:110,21,0
+CM000685.2	64807590	.	T	C	14.3183	.	DP=8;SGB=-0.379885;RPBZ=-0.57735;SCBZ=-0.57735;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,2,0,1;MQ=60	GT:PL	0/1:48,0,158
+CM000685.2	64807625	.	C	CA	40.4148	.	INDEL;IDV=4;IMF=0.5;DP=8;VDB=0.0058656;SGB=-0.556411;RPBZ=-2.64575;SCBZ=-2.64575;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,4;MQ=60	GT:PL	1/1:70,12,0
+CM000685.2	70426684	.	G	A	17.9624	.	DP=6;SGB=-0.379885;SCBZ=-0.707107;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,1,1,0;MQ=60	GT:PL	0/1:51,0,111
+CM000685.2	71140749	.	G	C	3.7597	.	DP=6;VDB=0.00671048;SGB=-0.556411;RPBZ=1.58114;MQBZ=-1.41421;MQSBZ=-1.73205;BQBZ=-1.58114;SCBZ=-2;FS=0;MQ0F=0;AC=1;AN=2;DP4=1,0,2,2;MQ=22	GT:PL	0/1:34,0,45
+CM000685.2	71141218	.	G	T	160.421	.	DP=21;VDB=1.29641e-11;SGB=-0.691153;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,18;MQ=60	GT:PL	1/1:190,51,0
+CM000685.2	74693452	.	A	C	90.4151	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL	1/1:120,6,0
+CM000685.2	79771481	.	C	G	165.416	.	DP=18;VDB=1.29641e-11;SGB=-0.691153;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,18,0;MQ=40	GT:PL	1/1:195,54,0
+CM000685.2	79771482	.	T	A	165.416	.	DP=18;VDB=1.29641e-11;SGB=-0.691153;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,18,0;MQ=40	GT:PL	1/1:195,54,0
+CM000685.2	79771588	.	A	C	225.417	.	DP=36;VDB=1.29641e-11;SGB=-0.691153;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,5,13;MQ=40	GT:PL	1/1:255,54,0
+CM000685.2	79797023	.	G	T	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000685.2	81011470	.	T	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000685.2	92036535	.	C	A	37.4152	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=47	GT:PL	1/1:67,6,0
+CM000685.2	92036665	.	A	G	58.4147	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=48	GT:PL	1/1:88,6,0
+CM000685.2	98885296	.	G	T	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000685.2	101360645	.	T	C	8.09106	.	DP=12;SGB=-0.379885;RPBZ=-0.316228;BQBZ=0.69282;SCBZ=-0.447214;FS=0;MQ0F=0;AC=1;AN=2;DP4=2,3,0,1;MQ=60	GT:PL	0/1:42,0,207
+CM000685.2	104631173	.	C	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000685.2	113183451	.	G	C	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:37,3,0
+CM000685.2	113353138	.	T	C	52.4146	.	DP=4;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=43	GT:PL	1/1:82,6,0
+CM000685.2	113353144	.	A	T	29.4193	.	DP=2;VDB=0.02;SGB=-0.453602;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,2;MQ=43	GT:PL	1/1:59,6,0
+CM000685.2	145194857	.	T	C	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
+CM000685.2	153569518	.	G	A	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+CM000685.2	153569523	.	C	G	8.13869	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:37,3,0
+KI270438.1	104273	.	G	A	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+KI270438.1	104313	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+KI270438.1	109860	.	A	C	9.88514	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=39	GT:PL	1/1:39,3,0
+KI270337.1	496	.	C	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+KI270337.1	545	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+KI270337.1	549	.	T	C	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+KI270337.1	559	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+KI270337.1	573	.	C	T	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+KI270337.1	592	.	A	G	30.4183	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL	1/1:60,3,0
+GL000216.2	25788	.	C	G	10.7923	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=40	GT:PL	1/1:40,3,0
+GL000216.2	25789	.	C	G	10.7923	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=40	GT:PL	1/1:40,3,0
+GL000216.2	25794	.	A	G	10.7923	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=40	GT:PL	1/1:40,3,0
+GL000216.2	25843	.	C	A	4.38466	.	DP=2;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=40	GT:PL	1/1:32,3,0
+ML143354.1	87579	.	G	GA	34.3642	.	INDEL;IDV=69;IMF=0.932432;DP=74;VDB=7.31057e-42;SGB=-0.693147;RPBZ=-4.64868;SCBZ=-4.54225;FS=0;MQ0F=0.945946;AC=2;AN=2;DP4=1,0,11,58;MQ=0	GT:PL	1/1:61,192,0
+J01415.2	14348	.	T	G	3.22451	.	DP=1;SGB=-0.379885;FS=0;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL	1/1:30,3,0
